@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-11-28T02:12:06.213Z",
+  "scannedAt": "2026-12-01T03:58:32.643Z",
   "universeSize": 1213,
   "scannedCount": 1213,
-  "passedCount": 254,
+  "passedCount": 311,
   "benchmark": {
     "symbol": "SPY",
-    "ret12_1": 13.01
+    "ret12_1": 11.09
   },
   "leaders": [
     {
@@ -17,7 +17,7 @@
       "ret3m": 3.03,
       "ret6m": 95.87,
       "ret12_1": 83.27,
-      "rs12_1": 70.26,
+      "rs12_1": 72.18,
       "sector": null,
       "industry": null,
       "sectorEtf": null,
@@ -56,149 +56,241 @@
       "recentDowngrades": [],
       "surpriseHistory": [],
       "recommendation": null,
-      "rsRating": 88,
+      "rsRating": 89,
       "compositeScore": 85,
       "epsRevision": null,
       "epsRevisionCounts": null
     },
     {
-      "symbol": "PLUG",
-      "name": "Plug Power, Inc.",
-      "price": 3.78,
-      "changePct": -0.26,
-      "ret1m": 35.97,
-      "ret3m": 107.69,
-      "ret6m": 51.81,
-      "ret12_1": 261.04,
-      "rs12_1": 248.03,
-      "sector": "Industrials",
-      "industry": "Electrical Equipment & Parts",
-      "sectorEtf": "XLI",
-      "sectorRS": 251.41,
-      "accel": 1,
-      "volExpand": 1.62,
-      "volTrend": 1.15,
-      "ma50": 2.77,
-      "avgVol20": 89405125,
-      "high52w": 4.58,
-      "high3m": 4.11,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": 60,
+      "symbol": "LFST",
+      "name": "LifeStance Health Group, Inc.",
+      "price": 13.99,
+      "changePct": -4.24,
+      "ret1m": 4.4,
+      "ret3m": 11.03,
+      "ret6m": 80.28,
+      "ret12_1": 109.05,
+      "rs12_1": 97.96,
+      "sector": "Healthcare",
+      "industry": "Medical Care Facilities",
+      "sectorEtf": "XLV",
+      "sectorRS": 90,
+      "accel": 1.2,
+      "volExpand": 1.13,
+      "volTrend": 1.5,
+      "ma50": 13.05,
+      "avgVol20": 8931615,
+      "high52w": 15.66,
+      "high3m": 15.66,
+      "vcpScore": 1,
+      "vcpDepth": 14,
+      "vcpBaseNumber": 6,
+      "vcpPivot": 14.91,
+      "vcpBaseDays": 16,
+      "vcpPriorPullbackPct": 16.1,
+      "qlibScore": 36,
       "qlibSubs": {
-        "kmid": 82,
-        "breakout": 46,
-        "roc20": 99,
-        "contract": 6,
-        "volExp": 13,
-        "chip": 38,
-        "align": 99,
-        "accel": 99
+        "kmid": 46,
+        "breakout": 29,
+        "roc20": 27,
+        "contract": 35,
+        "volExp": 73,
+        "chip": 0,
+        "align": 74,
+        "accel": 0
       },
       "isLeader": true,
       "isDiscovery": false,
-      "earningsDate": 1794182400,
-      "daysToEarnings": -19,
-      "shortPctOfFloat": 0.2425,
-      "shortRatio": 5.45,
+      "earningsDate": 1803513600,
+      "daysToEarnings": 86,
+      "shortPctOfFloat": 0.0777,
+      "shortRatio": 2.36,
       "recentUpgrades": [],
-      "recentDowngrades": [
-        {
-          "firm": "RBC Capital",
-          "action": "reit",
-          "date": "2026-11-10"
-        },
-        {
-          "firm": "HC Wainwright & Co.",
-          "action": "reit",
-          "date": "2026-11-10"
-        }
-      ],
+      "recentDowngrades": [],
       "surpriseHistory": [
         {
           "qtr": "2025-12-31 00:00:00",
-          "actual": -0.06,
-          "estimate": -0.10704,
-          "surprisePct": 0.4395
+          "actual": 0.08856,
+          "estimate": 0.05391,
+          "surprisePct": 0.64269996
         },
         {
           "qtr": "2026-03-31 00:00:00",
-          "actual": -0.18,
-          "estimate": -0.09944,
-          "surprisePct": -0.8101
+          "actual": 0.06568,
+          "estimate": 0.05948,
+          "surprisePct": 0.1042
         },
         {
           "qtr": "2026-06-30 00:00:00",
-          "actual": -0.07,
-          "estimate": -0.08,
-          "surprisePct": 0.125
+          "actual": 0.1092,
+          "estimate": 0.08247,
+          "surprisePct": 0.3241
         },
         {
           "qtr": "2026-09-30 00:00:00",
-          "actual": -0.0675,
-          "estimate": -0.06167,
-          "surprisePct": -0.0945
+          "actual": 0.1063,
+          "estimate": 0.08388,
+          "surprisePct": 0.2673
         }
       ],
       "recommendation": {
-        "strongBuy": 0,
-        "buy": 5,
-        "hold": 11,
-        "sell": 3,
+        "strongBuy": 2,
+        "buy": 7,
+        "hold": 2,
+        "sell": 0,
         "strongSell": 0
       },
-      "rsRating": 97,
-      "compositeScore": 84,
+      "rsRating": 92,
+      "compositeScore": 80,
       "epsRevision": {
-        "current": -0.24,
-        "pct90d": 10.0,
-        "pct30d": 11.11,
-        "pct7d": 0.0
+        "current": 0.4035,
+        "pct90d": -2.64,
+        "pct30d": 12.22,
+        "pct7d": 12.22
       },
       "epsRevisionCounts": {
-        "up7d": 1,
-        "up30d": 1,
+        "up7d": 3,
+        "up30d": 3,
         "down7d": 0,
         "down30d": 0
       }
     },
     {
+      "symbol": "VOR",
+      "name": "Vor Biopharma Inc.",
+      "price": 21.34,
+      "changePct": 0.61,
+      "ret1m": 8.43,
+      "ret3m": -5.74,
+      "ret6m": 56.22,
+      "ret12_1": 156.25,
+      "rs12_1": 145.16,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 128.33,
+      "accel": -3,
+      "volExpand": 1.55,
+      "volTrend": 1.07,
+      "ma50": 19.34,
+      "avgVol20": 924645,
+      "high52w": 26,
+      "high3m": 26,
+      "vcpScore": 4,
+      "vcpDepth": 14,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 21.84,
+      "vcpBaseDays": 5,
+      "vcpPriorPullbackPct": 11.5,
+      "qlibScore": 27,
+      "qlibSubs": {
+        "kmid": 32,
+        "breakout": 0,
+        "roc20": 38,
+        "contract": 33,
+        "volExp": 9,
+        "chip": 53,
+        "align": 50,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1805155200,
+      "daysToEarnings": 105,
+      "shortPctOfFloat": 0.1418,
+      "shortRatio": 10.13,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 307.53,
+          "estimate": -1.19104,
+          "surprisePct": 259.20288
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.726,
+          "estimate": -0.7825,
+          "surprisePct": 0.0722
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -0.8012,
+          "estimate": -0.70298,
+          "surprisePct": -0.1397
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -0.9022,
+          "estimate": -0.72,
+          "surprisePct": -0.2531
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 8,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 96,
+      "compositeScore": 80,
+      "epsRevision": {
+        "current": -6.6746,
+        "pct90d": -2.21,
+        "pct30d": -2.21,
+        "pct7d": -10.87
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 0,
+        "down30d": 1
+      }
+    },
+    {
       "symbol": "ETON",
       "name": "Eton Pharmaceuticals, Inc.",
-      "price": 65.23,
-      "changePct": -3.32,
-      "ret1m": 25.93,
-      "ret3m": 9.12,
-      "ret6m": 114.22,
-      "ret12_1": 220.74,
-      "rs12_1": 207.73,
+      "price": 65.13,
+      "changePct": -2.62,
+      "ret1m": 24.82,
+      "ret3m": 7.78,
+      "ret6m": 137.7,
+      "ret12_1": 237.73,
+      "rs12_1": 226.64,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "sectorEtf": "XLV",
-      "sectorRS": 206.74,
+      "sectorRS": 218.69,
       "accel": 5,
-      "volExpand": 0.86,
-      "volTrend": 1.21,
-      "ma50": 56.22,
-      "avgVol20": 682335,
+      "volExpand": 0.91,
+      "volTrend": 1.25,
+      "ma50": 56.61,
+      "avgVol20": 708485,
       "high52w": 70.64,
       "high3m": 70.64,
       "vcpScore": 3,
       "vcpDepth": 17,
       "vcpBaseNumber": 2,
-      "vcpPivot": 69.05,
-      "vcpBaseDays": 10,
+      "vcpPivot": 69.5,
+      "vcpBaseDays": 12,
       "vcpPriorPullbackPct": 16.2,
-      "qlibScore": null,
-      "qlibSubs": null,
+      "qlibScore": 37,
+      "qlibSubs": {
+        "kmid": 22,
+        "breakout": 48,
+        "roc20": 84,
+        "contract": 6,
+        "volExp": 26,
+        "chip": 39,
+        "align": 74,
+        "accel": 0
+      },
       "isLeader": true,
       "isDiscovery": false,
-      "earningsDate": 1793836800,
-      "daysToEarnings": -22,
+      "earningsDate": 1805932800,
+      "daysToEarnings": 114,
       "shortPctOfFloat": 0.1001,
       "shortRatio": 3.63,
       "recentUpgrades": [],
@@ -214,7 +306,7 @@
           "qtr": "2026-03-31 00:00:00",
           "actual": 0.14,
           "estimate": 0.14,
-          "surprisePct": 0
+          "surprisePct": 0.0
         },
         {
           "qtr": "2026-06-30 00:00:00",
@@ -242,13 +334,101 @@
         "current": 1.775,
         "pct90d": 26.79,
         "pct30d": 26.79,
-        "pct7d": 0
+        "pct7d": 0.0
       },
       "epsRevisionCounts": {
         "up7d": 2,
         "up30d": 1,
         "down7d": 0,
         "down30d": 0
+      }
+    },
+    {
+      "symbol": "TNGX",
+      "name": "Tango Therapeutics, Inc.",
+      "price": 26.17,
+      "changePct": 5.31,
+      "ret1m": 15.18,
+      "ret3m": 17.09,
+      "ret6m": 21.72,
+      "ret12_1": 118.04,
+      "rs12_1": 106.95,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 90.12,
+      "accel": 2.67,
+      "volExpand": 1.08,
+      "volTrend": 0.76,
+      "ma50": 23.6,
+      "avgVol20": 2819545,
+      "high52w": 34.39,
+      "high3m": 27.98,
+      "vcpScore": 4,
+      "vcpDepth": 16,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 26.39,
+      "vcpBaseDays": 5,
+      "vcpPriorPullbackPct": 14,
+      "qlibScore": 38,
+      "qlibSubs": {
+        "kmid": 50,
+        "breakout": 56,
+        "roc20": 57,
+        "contract": 14,
+        "volExp": 2,
+        "chip": 50,
+        "align": 74,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1804118400,
+      "daysToEarnings": 93,
+      "shortPctOfFloat": 0.2678,
+      "shortRatio": 10.4,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-09-30 00:00:00",
+          "actual": 0.13,
+          "estimate": -0.06938,
+          "surprisePct": 2.8737
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.32,
+          "estimate": -0.31455,
+          "surprisePct": -0.0173
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -0.39,
+          "estimate": -0.35083,
+          "surprisePct": -0.1116
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 10,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 93,
+      "compositeScore": 80,
+      "epsRevision": {
+        "current": -1.4692,
+        "pct90d": -6.44,
+        "pct30d": -5.15,
+        "pct7d": 0.16
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 1,
+        "down30d": 3
       }
     },
     {
@@ -260,11 +440,11 @@
       "ret3m": 5.78,
       "ret6m": 23.23,
       "ret12_1": 188.36,
-      "rs12_1": 175.35,
+      "rs12_1": 177.27,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "sectorEtf": "XLV",
-      "sectorRS": 174.36,
+      "sectorRS": 169.31,
       "accel": 5,
       "volExpand": 0.8,
       "volTrend": 1.05,
@@ -291,8 +471,8 @@
       },
       "isLeader": true,
       "isDiscovery": false,
-      "earningsDate": 1793232000,
-      "daysToEarnings": -29,
+      "earningsDate": 1803513600,
+      "daysToEarnings": 86,
       "shortPctOfFloat": 0.094799995,
       "shortRatio": 3.89,
       "recentUpgrades": [
@@ -352,1441 +532,24 @@
       }
     },
     {
-      "symbol": "VOR",
-      "name": "Vor Biopharma Inc.",
-      "price": 20.39,
-      "changePct": 0.1,
-      "ret1m": -1.26,
-      "ret3m": -9.98,
-      "ret6m": 36.21,
-      "ret12_1": 147.9,
-      "rs12_1": 134.89,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 123.44,
-      "accel": 0.38,
-      "volExpand": 1.55,
-      "volTrend": 1.03,
-      "ma50": 19.35,
-      "avgVol20": 863181,
-      "high52w": 26,
-      "high3m": 26,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1793318400,
-      "daysToEarnings": -28,
-      "shortPctOfFloat": 0.1418,
-      "shortRatio": 10.13,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 307.53,
-          "estimate": -1.19104,
-          "surprisePct": 259.20288
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.726,
-          "estimate": -0.7825,
-          "surprisePct": 0.0722
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": -0.8012,
-          "estimate": -0.70298,
-          "surprisePct": -0.1397
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -0.9022,
-          "estimate": -0.72,
-          "surprisePct": -0.2531
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 8,
-        "hold": 1,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 94,
-      "compositeScore": 79,
-      "epsRevision": {
-        "current": -6.6746,
-        "pct90d": -2.21,
-        "pct30d": -2.21,
-        "pct7d": -10.87
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 0,
-        "down30d": 1
-      }
-    },
-    {
-      "symbol": "ANF",
-      "name": "Abercrombie & Fitch Company",
-      "price": 176.96,
-      "changePct": 5.27,
-      "ret1m": 9.75,
-      "ret3m": 19.23,
-      "ret6m": 129.16,
-      "ret12_1": 64.75,
-      "rs12_1": 51.74,
-      "sector": "Consumer Cyclical",
-      "industry": "Apparel Retail",
-      "sectorEtf": "XLY",
-      "sectorRS": 67.2,
-      "accel": 1.52,
-      "volExpand": 1.78,
-      "volTrend": 1.04,
-      "ma50": 149.19,
-      "avgVol20": 1316813,
-      "high52w": 185.72,
-      "high3m": 185.72,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1804032000,
-      "daysToEarnings": 95,
-      "shortPctOfFloat": 0.1607,
-      "shortRatio": 4.48,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2026-01-31 00:00:00",
-          "actual": 3.68,
-          "estimate": 3.56862,
-          "surprisePct": 0.0312
-        },
-        {
-          "qtr": "2026-04-30 00:00:00",
-          "actual": 1.47,
-          "estimate": 1.27043,
-          "surprisePct": 0.1571
-        },
-        {
-          "qtr": "2026-07-31 00:00:00",
-          "actual": 4.17,
-          "estimate": 1.96764,
-          "surprisePct": 1.1193
-        },
-        {
-          "qtr": "2026-10-31 00:00:00",
-          "actual": 3.82,
-          "estimate": 3.14802,
-          "surprisePct": 0.21350001
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 7,
-        "hold": 7,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 83,
-      "compositeScore": 78,
-      "epsRevision": {
-        "current": 13.6294,
-        "pct90d": 0.41,
-        "pct30d": 1.35,
-        "pct7d": 0.49
-      },
-      "epsRevisionCounts": {
-        "up7d": 5,
-        "up30d": 5,
-        "down7d": 0,
-        "down30d": 0
-      }
-    },
-    {
-      "symbol": "TBPH",
-      "name": "Theravance Biopharma, Inc.",
-      "price": 16.22,
-      "changePct": -1.76,
-      "ret1m": -5.86,
-      "ret3m": -13.77,
-      "ret6m": -9.64,
-      "ret12_1": 87.28,
-      "rs12_1": 74.27,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 62.82,
-      "accel": 1.28,
-      "volExpand": 1.18,
-      "volTrend": 0.77,
-      "ma50": 15.82,
-      "avgVol20": 342720,
-      "high52w": 21.03,
-      "high3m": 20.4,
-      "vcpScore": 4,
-      "vcpDepth": 17,
-      "vcpBaseNumber": 1,
-      "vcpPivot": 17.24,
-      "vcpBaseDays": 37,
-      "vcpPriorPullbackPct": 25.5,
-      "qlibScore": 27,
-      "qlibSubs": {
-        "kmid": 55,
-        "breakout": 0,
-        "roc20": 0,
-        "contract": 80,
-        "volExp": 0,
-        "chip": 30,
-        "align": 50,
-        "accel": 0
-      },
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1794268800,
-      "daysToEarnings": -17,
-      "shortPctOfFloat": 0.051799998,
-      "shortRatio": 4.54,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-09-30 00:00:00",
-          "actual": 0.0435,
-          "estimate": -0.05,
-          "surprisePct": 1.87
-        },
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 0.059,
-          "estimate": 0.32667,
-          "surprisePct": -0.8194
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.0125,
-          "estimate": 0.09,
-          "surprisePct": -0.8611
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 0.1832,
-          "estimate": 0.07,
-          "surprisePct": 1.6171001
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 0,
-        "buy": 0,
-        "hold": 3,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 88,
-      "compositeScore": 78,
-      "epsRevision": {
-        "current": 0.21,
-        "pct90d": 0,
-        "pct30d": 0,
-        "pct7d": 0
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 0,
-        "down30d": 0
-      }
-    },
-    {
-      "symbol": "DOCN",
-      "name": "DigitalOcean Holdings, Inc.",
-      "price": 154.87,
-      "changePct": -2.23,
-      "ret1m": 80.86,
-      "ret3m": 128.89,
-      "ret6m": 242.71,
-      "ret12_1": 175.34,
-      "rs12_1": 162.33,
-      "sector": "Technology",
-      "industry": "Software - Infrastructure",
-      "sectorEtf": "IGV",
-      "sectorRS": 167.82,
-      "accel": 1.88,
-      "volExpand": 0.81,
-      "volTrend": 0.81,
-      "ma50": 97.27,
-      "avgVol20": 4054545,
-      "high52w": 164.77,
-      "high3m": 164.77,
-      "vcpScore": 4,
-      "vcpDepth": 12,
-      "vcpBaseNumber": 2,
-      "vcpPivot": 164.77,
-      "vcpBaseDays": 8,
-      "vcpPriorPullbackPct": 4.4,
-      "qlibScore": 65,
-      "qlibSubs": {
-        "kmid": 99,
-        "breakout": 59,
-        "roc20": 99,
-        "contract": 0,
-        "volExp": 5,
-        "chip": 81,
-        "align": 74,
-        "accel": 99
-      },
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1803340800,
-      "daysToEarnings": 87,
-      "shortPctOfFloat": 0.094399996,
-      "shortRatio": 2.24,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 0.44,
-          "estimate": 0.3809,
-          "surprisePct": 0.1552
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.44,
-          "estimate": 0.26241,
-          "surprisePct": 0.6768
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 0.45,
-          "estimate": 0.26023,
-          "surprisePct": 0.7292
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 0.45,
-          "estimate": 0.31739,
-          "surprisePct": 0.41779998
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 4,
-        "buy": 11,
-        "hold": 2,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 95,
-      "compositeScore": 78,
-      "epsRevision": {
-        "current": 1.632,
-        "pct90d": 12.32,
-        "pct30d": 12.42,
-        "pct7d": 0.0
-      },
-      "epsRevisionCounts": {
-        "up7d": 12,
-        "up30d": 11,
-        "down7d": 1,
-        "down30d": 2
-      }
-    },
-    {
-      "symbol": "HZO",
-      "name": "MarineMax, Inc.  (FL)",
-      "price": 52.94,
-      "changePct": 0,
-      "ret1m": 0.84,
-      "ret3m": 1.46,
-      "ret6m": 53.72,
-      "ret12_1": 124.55,
-      "rs12_1": 111.54,
-      "sector": "Consumer Cyclical",
-      "industry": "Specialty Retail",
-      "sectorEtf": "XLY",
-      "sectorRS": 127,
-      "accel": null,
-      "volExpand": 1.16,
-      "volTrend": 1.07,
-      "ma50": 52.54,
-      "avgVol20": 850080,
-      "high52w": 52.97,
-      "high3m": 52.97,
-      "vcpScore": 1,
-      "vcpDepth": 2,
-      "vcpBaseNumber": 4,
-      "vcpPivot": 52.97,
-      "vcpBaseDays": 60,
-      "vcpPriorPullbackPct": 0.9,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1801094400,
-      "daysToEarnings": 62,
-      "shortPctOfFloat": 0.0919,
-      "shortRatio": 2.3,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": -0.21,
-          "estimate": -0.08191,
-          "surprisePct": -1.5638001
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.04,
-          "estimate": 0.02687,
-          "surprisePct": 0.48860002
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 0.81,
-          "estimate": 0.83203,
-          "surprisePct": -0.026500002
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -0.08,
-          "estimate": 0.04745,
-          "surprisePct": -2.686
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 0,
-        "buy": 1,
-        "hold": 8,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 93,
-      "compositeScore": 78,
-      "epsRevision": {
-        "current": 1.4574,
-        "pct90d": -7.43,
-        "pct30d": -7.43,
-        "pct7d": -7.43
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 2,
-        "down30d": 2
-      }
-    },
-    {
-      "symbol": "RLAY",
-      "name": "Relay Therapeutics, Inc.",
-      "price": 18.24,
-      "changePct": 0.66,
-      "ret1m": -7.36,
-      "ret3m": -2.82,
-      "ret6m": 29.82,
-      "ret12_1": 148.61,
-      "rs12_1": 135.6,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 124.15,
-      "accel": null,
-      "volExpand": 1.01,
-      "volTrend": 1.08,
-      "ma50": 18.06,
-      "avgVol20": 2823088,
-      "high52w": 21.27,
-      "high3m": 20.96,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1793750400,
-      "daysToEarnings": -24,
-      "shortPctOfFloat": 0.2349,
-      "shortRatio": 17.75,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": -0.31,
-          "estimate": -0.39586,
-          "surprisePct": 0.2169
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.41,
-          "estimate": -0.3565,
-          "surprisePct": -0.15010001
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": -0.41,
-          "estimate": -0.39274,
-          "surprisePct": -0.043899998
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -0.37,
-          "estimate": -0.39831,
-          "surprisePct": 0.071100004
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 3,
-        "buy": 9,
-        "hold": 0,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 94,
-      "compositeScore": 77,
-      "epsRevision": {
-        "current": -1.5559,
-        "pct90d": 4.4,
-        "pct30d": 3.58,
-        "pct7d": 3.58
-      },
-      "epsRevisionCounts": {
-        "up7d": 4,
-        "up30d": 4,
-        "down7d": 1,
-        "down30d": 1
-      }
-    },
-    {
-      "symbol": "TNGX",
-      "name": "Tango Therapeutics, Inc.",
-      "price": 25,
-      "changePct": 1.21,
-      "ret1m": 12.46,
-      "ret3m": 7.11,
-      "ret6m": 13.74,
-      "ret12_1": 103.76,
-      "rs12_1": 90.75,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 79.3,
-      "accel": 5,
-      "volExpand": 0.93,
-      "volTrend": 0.77,
-      "ma50": 23.49,
-      "avgVol20": 2917350,
-      "high52w": 34.39,
-      "high3m": 27.98,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1794182400,
-      "daysToEarnings": -19,
-      "shortPctOfFloat": 0.2678,
-      "shortRatio": 10.4,
-      "recentUpgrades": [],
-      "recentDowngrades": [
-        {
-          "firm": "HC Wainwright & Co.",
-          "action": "reit",
-          "date": "2026-10-29"
-        }
-      ],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-09-30 00:00:00",
-          "actual": 0.13,
-          "estimate": -0.06938,
-          "surprisePct": 2.8737
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.32,
-          "estimate": -0.31455,
-          "surprisePct": -0.0173
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -0.39,
-          "estimate": -0.35083,
-          "surprisePct": -0.1116
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 10,
-        "hold": 1,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 90,
-      "compositeScore": 77,
-      "epsRevision": {
-        "current": -1.4692,
-        "pct90d": -6.44,
-        "pct30d": -5.15,
-        "pct7d": 0.16
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 1,
-        "down30d": 3
-      }
-    },
-    {
-      "symbol": "KOD",
-      "name": "Kodiak Sciences Inc",
-      "price": 110.38,
-      "changePct": -3.75,
-      "ret1m": 13.75,
-      "ret3m": 192.63,
-      "ret6m": 200.68,
-      "ret12_1": 322.28,
-      "rs12_1": 309.27,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 297.82,
-      "accel": 0.21,
-      "volExpand": 1,
-      "volTrend": 0.73,
-      "ma50": 87.76,
-      "avgVol20": 807242,
-      "high52w": 115.91,
-      "high3m": 115.91,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1794441600,
-      "daysToEarnings": -15,
-      "shortPctOfFloat": 0.1881,
-      "shortRatio": 8.09,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": -1.04,
-          "estimate": -1.05315,
-          "surprisePct": 0.0125
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.94,
-          "estimate": -1.01146,
-          "surprisePct": 0.070700005
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": -1.05,
-          "estimate": -0.95588,
-          "surprisePct": -0.098500006
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -1.05,
-          "estimate": -1.01066,
-          "surprisePct": -0.038900003
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 5,
-        "hold": 1,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 98,
-      "compositeScore": 76,
-      "epsRevision": {
-        "current": -4.0004,
-        "pct90d": -1.26,
-        "pct30d": -0.49,
-        "pct7d": -0.49
-      },
-      "epsRevisionCounts": {
-        "up7d": 2,
-        "up30d": 2,
-        "down7d": 0,
-        "down30d": 0
-      }
-    },
-    {
-      "symbol": "FOSL",
-      "name": "Fossil Group, Inc.",
-      "price": 8.27,
-      "changePct": 3.63,
-      "ret1m": 24.36,
-      "ret3m": 54.58,
-      "ret6m": 88.81,
-      "ret12_1": 120.93,
-      "rs12_1": 107.92,
-      "sector": "Consumer Cyclical",
-      "industry": "Footwear & Accessories",
-      "sectorEtf": "XLY",
-      "sectorRS": 123.38,
-      "accel": 1.34,
-      "volExpand": 0.77,
-      "volTrend": 1.35,
-      "ma50": 7.08,
-      "avgVol20": 1522643,
-      "high52w": 10.55,
-      "high3m": 10.55,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1794268800,
-      "daysToEarnings": -17,
-      "shortPctOfFloat": 0.09,
-      "shortRatio": 4.28,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": -0.33,
-          "estimate": -0.005,
-          "surprisePct": -65
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.03,
-          "estimate": -0.285,
-          "surprisePct": 0.8947
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": -0.13,
-          "estimate": -0.42,
-          "surprisePct": 0.6905
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 0.23,
-          "estimate": 0.06,
-          "surprisePct": 2.8332999
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 3,
-        "hold": 0,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 92,
-      "compositeScore": 76,
-      "epsRevision": {
-        "current": -2.515,
-        "pct90d": -383.65,
-        "pct30d": -57.19,
-        "pct7d": -57.19
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 1,
-        "down30d": 1
-      }
-    },
-    {
-      "symbol": "NE",
-      "name": "Noble Corporation plc A",
-      "price": 52.9,
-      "changePct": 0.74,
-      "ret1m": 13.11,
-      "ret3m": 21.69,
-      "ret6m": 78.29,
-      "ret12_1": 94.23,
-      "rs12_1": 81.22,
-      "sector": "Energy",
-      "industry": "Oil & Gas Drilling",
-      "sectorEtf": "XLE",
-      "sectorRS": 42.87,
-      "accel": 1.81,
-      "volExpand": 0.73,
-      "volTrend": 1.02,
-      "ma50": 48.87,
-      "avgVol20": 1615375,
-      "high52w": 54.57,
-      "high3m": 54.57,
-      "vcpScore": 3,
-      "vcpDepth": 17,
-      "vcpBaseNumber": 6,
-      "vcpPivot": 54.57,
-      "vcpBaseDays": 19,
-      "vcpPriorPullbackPct": 9.3,
-      "qlibScore": 48,
-      "qlibSubs": {
-        "kmid": 55,
-        "breakout": 79,
-        "roc20": 51,
-        "contract": 47,
-        "volExp": 0,
-        "chip": 45,
-        "align": 99,
-        "accel": 7
-      },
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1802217600,
-      "daysToEarnings": 74,
-      "shortPctOfFloat": 0.1248,
-      "shortRatio": 10.18,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 0.09,
-          "estimate": 0.15292,
-          "surprisePct": -0.4115
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.26,
-          "estimate": 0.20603,
-          "surprisePct": 0.262
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 0.01,
-          "estimate": 0.18385,
-          "surprisePct": -0.9456
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -0.57,
-          "estimate": 0.2264,
-          "surprisePct": -3.5177
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 3,
-        "hold": 8,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 89,
-      "compositeScore": 75,
-      "epsRevision": {
-        "current": -0.2866,
-        "pct90d": -156.84,
-        "pct30d": -157.01,
-        "pct7d": 0.0
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 5,
-        "down30d": 5
-      }
-    },
-    {
-      "symbol": "FOLD",
-      "name": "FOLD",
-      "price": 14.49,
-      "changePct": 0,
-      "ret1m": 0.56,
-      "ret3m": 1.4,
-      "ret6m": 67.13,
-      "ret12_1": 124.11,
-      "rs12_1": 111.09,
-      "sector": null,
-      "industry": null,
-      "sectorEtf": null,
-      "sectorRS": null,
-      "accel": null,
-      "volExpand": 0.94,
-      "volTrend": 0.81,
-      "ma50": 14.4,
-      "avgVol20": 2696205,
-      "high52w": 14.5,
-      "high3m": 14.5,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": 51,
-      "qlibSubs": {
-        "kmid": 39,
-        "breakout": 99,
-        "roc20": 16,
-        "contract": 99,
-        "volExp": 0,
-        "chip": 6,
-        "align": 99,
-        "accel": null
-      },
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": null,
-      "daysToEarnings": null,
-      "shortPctOfFloat": null,
-      "shortRatio": null,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [],
-      "recommendation": null,
-      "rsRating": 92,
-      "compositeScore": 75,
-      "epsRevision": null,
-      "epsRevisionCounts": null
-    },
-    {
-      "symbol": "DAWN",
-      "name": "DAWN",
-      "price": 21.53,
-      "changePct": 0,
-      "ret1m": 0.61,
-      "ret3m": 78.97,
-      "ret6m": 192.53,
-      "ret12_1": 242.4,
-      "rs12_1": 229.39,
-      "sector": null,
-      "industry": null,
-      "sectorEtf": null,
-      "sectorRS": null,
-      "accel": 0.02,
-      "volExpand": 0.99,
-      "volTrend": 0.28,
-      "ma50": 18.42,
-      "avgVol20": 1356682,
-      "high52w": 21.53,
-      "high3m": 21.53,
-      "vcpScore": 4,
-      "vcpDepth": 2,
-      "vcpBaseNumber": 1,
-      "vcpPivot": 21.53,
-      "vcpBaseDays": 35,
-      "vcpPriorPullbackPct": -60.8,
-      "qlibScore": 59,
-      "qlibSubs": {
-        "kmid": 57,
-        "breakout": 99,
-        "roc20": 16,
-        "contract": 99,
-        "volExp": 0,
-        "chip": 99,
-        "align": 99,
-        "accel": 0
-      },
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": null,
-      "daysToEarnings": null,
-      "shortPctOfFloat": null,
-      "shortRatio": null,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [],
-      "recommendation": null,
-      "rsRating": 97,
-      "compositeScore": 75,
-      "epsRevision": null,
-      "epsRevisionCounts": null
-    },
-    {
-      "symbol": "LFST",
-      "name": "LifeStance Health Group, Inc.",
-      "price": 14.48,
-      "changePct": 2.26,
-      "ret1m": 8.14,
-      "ret3m": 17.63,
-      "ret6m": 87.81,
-      "ret12_1": 106,
-      "rs12_1": 92.99,
-      "sector": "Healthcare",
-      "industry": "Medical Care Facilities",
-      "sectorEtf": "XLV",
-      "sectorRS": 92,
-      "accel": 1.39,
-      "volExpand": 0.64,
-      "volTrend": 1.42,
-      "ma50": 12.98,
-      "avgVol20": 7421720,
-      "high52w": 15.66,
-      "high3m": 15.66,
-      "vcpScore": 1,
-      "vcpDepth": 14,
-      "vcpBaseNumber": 6,
-      "vcpPivot": 14.91,
-      "vcpBaseDays": 14,
-      "vcpPriorPullbackPct": 16.1,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1793836800,
-      "daysToEarnings": -23,
-      "shortPctOfFloat": 0.0777,
-      "shortRatio": 2.36,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 0.08856,
-          "estimate": 0.05391,
-          "surprisePct": 0.64269996
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.06568,
-          "estimate": 0.05948,
-          "surprisePct": 0.1042
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 0.1092,
-          "estimate": 0.08247,
-          "surprisePct": 0.3241
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 0.1063,
-          "estimate": 0.08388,
-          "surprisePct": 0.2673
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 2,
-        "buy": 7,
-        "hold": 2,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 91,
-      "compositeScore": 75,
-      "epsRevision": {
-        "current": 0.4035,
-        "pct90d": -2.64,
-        "pct30d": 12.22,
-        "pct7d": 12.22
-      },
-      "epsRevisionCounts": {
-        "up7d": 3,
-        "up30d": 3,
-        "down7d": 0,
-        "down30d": 0
-      }
-    },
-    {
-      "symbol": "ALEC",
-      "name": "Alector, Inc.",
-      "price": 2.73,
-      "changePct": 0.74,
-      "ret1m": 21.33,
-      "ret3m": 16.67,
-      "ret6m": 26.39,
-      "ret12_1": 69.17,
-      "rs12_1": 56.16,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 44.71,
-      "accel": 3.84,
-      "volExpand": 1.25,
-      "volTrend": 0.43,
-      "ma50": 2.12,
-      "avgVol20": 2023420,
-      "high52w": 2.84,
-      "high3m": 2.84,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1793836800,
-      "daysToEarnings": -23,
-      "shortPctOfFloat": 0.0642,
-      "shortRatio": 4.21,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": -0.34,
-          "estimate": -0.36333,
-          "surprisePct": 0.0642
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.21,
-          "estimate": -0.27714,
-          "surprisePct": 0.24229999
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": -0.21,
-          "estimate": -0.22833,
-          "surprisePct": 0.080299996
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 1.11,
-          "estimate": 0.062,
-          "surprisePct": 16.9032
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 0,
-        "buy": 4,
-        "hold": 2,
-        "sell": 1,
-        "strongSell": 1
-      },
-      "rsRating": 84,
-      "compositeScore": 74,
-      "epsRevision": {
-        "current": 0.93,
-        "pct90d": 207.72,
-        "pct30d": 284.52,
-        "pct7d": 16.25
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 2,
-        "down7d": 0,
-        "down30d": 0
-      }
-    },
-    {
-      "symbol": "NVCT",
-      "name": "Nuvectis Pharma, Inc.",
-      "price": 21.48,
-      "changePct": 0.61,
-      "ret1m": 16.99,
-      "ret3m": -9.48,
-      "ret6m": 120.31,
-      "ret12_1": 194.23,
-      "rs12_1": 181.22,
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 169.77,
-      "accel": -3,
-      "volExpand": 0.92,
-      "volTrend": 1.13,
-      "ma50": 20.12,
-      "avgVol20": 223554,
-      "high52w": 29.27,
-      "high3m": 25.19,
-      "vcpScore": 4,
-      "vcpDepth": 17,
-      "vcpBaseNumber": 1,
-      "vcpPivot": 21.78,
-      "vcpBaseDays": 12,
-      "vcpPriorPullbackPct": 16,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1802217600,
-      "daysToEarnings": 74,
-      "shortPctOfFloat": 0.1062,
-      "shortRatio": 12.18,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": -0.31,
-          "estimate": -0.308,
-          "surprisePct": -0.0064999997
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": -0.26,
-          "estimate": -0.314,
-          "surprisePct": 0.172
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": -0.3,
-          "estimate": -0.262,
-          "surprisePct": -0.145
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": -1.02,
-          "estimate": -0.24167,
-          "surprisePct": -3.2206
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 2,
-        "buy": 4,
-        "hold": 0,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 96,
-      "compositeScore": 74,
-      "epsRevision": {
-        "current": -2.0333,
-        "pct90d": -102.52,
-        "pct30d": -94.89,
-        "pct7d": -94.89
-      },
-      "epsRevisionCounts": {
-        "up7d": 1,
-        "up30d": 2,
-        "down7d": 1,
-        "down30d": 0
-      }
-    },
-    {
-      "symbol": "CAKE",
-      "name": "The Cheesecake Factory Incorpor",
-      "price": 109.66,
-      "changePct": 0.22,
-      "ret1m": 3.72,
-      "ret3m": -2.15,
-      "ret6m": 66.05,
-      "ret12_1": 121.84,
-      "rs12_1": 108.83,
-      "sector": "Consumer Cyclical",
-      "industry": "Restaurants",
-      "sectorEtf": "XLY",
-      "sectorRS": 124.3,
-      "accel": null,
-      "volExpand": 0.81,
-      "volTrend": 0.96,
-      "ma50": 109.18,
-      "avgVol20": 1389575,
-      "high52w": 120.78,
-      "high3m": 120.78,
-      "vcpScore": 4,
-      "vcpDepth": 15,
-      "vcpBaseNumber": 2,
-      "vcpPivot": 120.78,
-      "vcpBaseDays": 20,
-      "vcpPriorPullbackPct": 11.2,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1802822400,
-      "daysToEarnings": 82,
-      "shortPctOfFloat": 0.3745,
-      "shortRatio": 6.45,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 1,
-          "estimate": 0.98556,
-          "surprisePct": 0.0147
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 1.05,
-          "estimate": 1.01459,
-          "surprisePct": 0.0349
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 1.44,
-          "estimate": 1.18119,
-          "surprisePct": 0.2191
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 1.02,
-          "estimate": 0.9572,
-          "surprisePct": 0.0656
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 0,
-        "buy": 4,
-        "hold": 13,
-        "sell": 1,
-        "strongSell": 1
-      },
-      "rsRating": 92,
-      "compositeScore": 74,
-      "epsRevision": {
-        "current": 4.7053,
-        "pct90d": 4.71,
-        "pct30d": 2.78,
-        "pct7d": 0.03
-      },
-      "epsRevisionCounts": {
-        "up7d": 8,
-        "up30d": 11,
-        "down7d": 4,
-        "down30d": 1
-      }
-    },
-    {
-      "symbol": "UTZ",
-      "name": "Utz Brands Inc",
-      "price": 14.29,
-      "changePct": 0.21,
-      "ret1m": 0,
-      "ret3m": 0.56,
-      "ret6m": 83.91,
-      "ret12_1": 47.47,
-      "rs12_1": 34.46,
-      "sector": "Consumer Defensive",
-      "industry": "Packaged Foods",
-      "sectorEtf": "XLP",
-      "sectorRS": 38.06,
-      "accel": null,
-      "volExpand": 2.22,
-      "volTrend": 1.33,
-      "ma50": 14.27,
-      "avgVol20": 3455255,
-      "high52w": 14.36,
-      "high3m": 14.36,
-      "vcpScore": 0,
-      "vcpDepth": null,
-      "vcpBaseNumber": 0,
-      "vcpPivot": null,
-      "vcpBaseDays": 0,
-      "vcpPriorPullbackPct": null,
-      "qlibScore": 57,
-      "qlibSubs": {
-        "kmid": 37,
-        "breakout": 96,
-        "roc20": 14,
-        "contract": 99,
-        "volExp": 56,
-        "chip": 25,
-        "align": 74,
-        "accel": null
-      },
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1802304000,
-      "daysToEarnings": 76,
-      "shortPctOfFloat": 0.0682,
-      "shortRatio": 2.55,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-12-31 00:00:00",
-          "actual": 0.26,
-          "estimate": 0.25496,
-          "surprisePct": 0.0198
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.15,
-          "estimate": 0.13926,
-          "surprisePct": 0.0771
-        },
-        {
-          "qtr": "2026-06-30 00:00:00",
-          "actual": 0.19,
-          "estimate": 0.19634,
-          "surprisePct": -0.0323
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 0.1,
-          "estimate": 0.22608,
-          "surprisePct": -0.5577
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 0,
-        "hold": 8,
-        "sell": 0,
-        "strongSell": 0
-      },
-      "rsRating": 75,
-      "compositeScore": 74,
-      "epsRevision": {
-        "current": 0.6088,
-        "pct90d": -21.63,
-        "pct30d": -21.61,
-        "pct7d": 0
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 2,
-        "down30d": 3
-      }
-    },
-    {
       "symbol": "MRNA",
       "name": "Moderna, Inc.",
-      "price": 220.84,
-      "changePct": -2.88,
-      "ret1m": 3.12,
-      "ret3m": 60.04,
-      "ret6m": 367.98,
-      "ret12_1": 724.35,
-      "rs12_1": 711.33,
+      "price": 243.8,
+      "changePct": 6.63,
+      "ret1m": 9.96,
+      "ret3m": 58.03,
+      "ret6m": 434.18,
+      "ret12_1": 817.72,
+      "rs12_1": 806.62,
       "sector": "Healthcare",
       "industry": "Biotechnology",
       "sectorEtf": "IBB",
-      "sectorRS": 699.88,
-      "accel": 0.16,
-      "volExpand": 0.83,
-      "volTrend": 0.64,
-      "ma50": 212.37,
-      "avgVol20": 9249883,
+      "sectorRS": 789.79,
+      "accel": 0.51,
+      "volExpand": 1.23,
+      "volTrend": 0.71,
+      "ma50": 215.58,
+      "avgVol20": 10660570,
       "high52w": 280.8,
       "high3m": 280.8,
       "vcpScore": 0,
@@ -1795,12 +558,21 @@
       "vcpPivot": null,
       "vcpBaseDays": 0,
       "vcpPriorPullbackPct": null,
-      "qlibScore": null,
-      "qlibSubs": null,
+      "qlibScore": 38,
+      "qlibSubs": {
+        "kmid": 93,
+        "breakout": 12,
+        "roc20": 42,
+        "contract": 11,
+        "volExp": 0,
+        "chip": 72,
+        "align": 74,
+        "accel": 0
+      },
       "isLeader": true,
       "isDiscovery": false,
       "earningsDate": 1802390400,
-      "daysToEarnings": 77,
+      "daysToEarnings": 73,
       "shortPctOfFloat": 0.098900005,
       "shortRatio": 2.16,
       "recentUpgrades": [],
@@ -1845,7 +617,7 @@
         "strongSell": 1
       },
       "rsRating": 99,
-      "compositeScore": 74,
+      "compositeScore": 79,
       "epsRevision": {
         "current": -7.292,
         "pct90d": 14.65,
@@ -1860,6 +632,1422 @@
       }
     },
     {
+      "symbol": "HZO",
+      "name": "MarineMax, Inc.  (FL)",
+      "price": 52.98,
+      "changePct": 0.04,
+      "ret1m": 0.42,
+      "ret3m": 1.65,
+      "ret6m": 52.46,
+      "ret12_1": 131.61,
+      "rs12_1": 120.52,
+      "sector": "Consumer Cyclical",
+      "industry": "Specialty Retail",
+      "sectorEtf": "XLY",
+      "sectorRS": 134.07,
+      "accel": null,
+      "volExpand": 1.24,
+      "volTrend": 1.07,
+      "ma50": 52.57,
+      "avgVol20": 885225,
+      "high52w": 53,
+      "high3m": 53,
+      "vcpScore": 1,
+      "vcpDepth": 2,
+      "vcpBaseNumber": 4,
+      "vcpPivot": 53,
+      "vcpBaseDays": 60,
+      "vcpPriorPullbackPct": 0.9,
+      "qlibScore": 62,
+      "qlibSubs": {
+        "kmid": 38,
+        "breakout": 99,
+        "roc20": 15,
+        "contract": 99,
+        "volExp": 12,
+        "chip": 75,
+        "align": 99,
+        "accel": null
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1801094400,
+      "daysToEarnings": 58,
+      "shortPctOfFloat": 0.0919,
+      "shortRatio": 2.3,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -0.21,
+          "estimate": -0.08191,
+          "surprisePct": -1.5638001
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 0.04,
+          "estimate": 0.02687,
+          "surprisePct": 0.48860002
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 0.81,
+          "estimate": 0.83203,
+          "surprisePct": -0.026500002
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -0.08,
+          "estimate": 0.04745,
+          "surprisePct": -2.686
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 0,
+        "buy": 1,
+        "hold": 8,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 94,
+      "compositeScore": 79,
+      "epsRevision": {
+        "current": 1.4574,
+        "pct90d": -7.43,
+        "pct30d": -7.43,
+        "pct7d": -7.43
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 2,
+        "down30d": 2
+      }
+    },
+    {
+      "symbol": "ANF",
+      "name": "Abercrombie & Fitch Company",
+      "price": 186.12,
+      "changePct": 0.92,
+      "ret1m": 13.18,
+      "ret3m": 32.3,
+      "ret6m": 143.52,
+      "ret12_1": 61.37,
+      "rs12_1": 50.28,
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "sectorEtf": "XLY",
+      "sectorRS": null,
+      "accel": 1.22,
+      "volExpand": 1.83,
+      "volTrend": 1.07,
+      "ma50": 151.11,
+      "avgVol20": 1388295,
+      "high52w": 190.71,
+      "high3m": 190.71,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 59,
+      "qlibSubs": {
+        "kmid": 49,
+        "breakout": 83,
+        "roc20": 51,
+        "contract": 10,
+        "volExp": 4,
+        "chip": 78,
+        "align": 99,
+        "accel": 99
+      },
+      "isLeader": true,
+      "isDiscovery": true,
+      "earningsDate": 1804032000,
+      "daysToEarnings": 92,
+      "shortPctOfFloat": 0.1607,
+      "shortRatio": 4.48,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2026-01-31 00:00:00",
+          "actual": 3.68,
+          "estimate": 3.56862,
+          "surprisePct": 0.0312
+        },
+        {
+          "qtr": "2026-04-30 00:00:00",
+          "actual": 1.47,
+          "estimate": 1.27043,
+          "surprisePct": 0.1571
+        },
+        {
+          "qtr": "2026-07-31 00:00:00",
+          "actual": 4.17,
+          "estimate": 1.96764,
+          "surprisePct": 1.1193
+        },
+        {
+          "qtr": "2026-10-31 00:00:00",
+          "actual": 3.82,
+          "estimate": 3.14802,
+          "surprisePct": 0.21350001
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 6,
+        "hold": 8,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 82,
+      "compositeScore": 78,
+      "epsRevision": {
+        "current": 13.6294,
+        "pct90d": 0.41,
+        "pct30d": 1.35,
+        "pct7d": 0.49
+      },
+      "epsRevisionCounts": {
+        "up7d": 5,
+        "up30d": 5,
+        "down7d": 0,
+        "down30d": 0
+      }
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "price": 403.96,
+      "changePct": 10.14,
+      "ret1m": 10.41,
+      "ret3m": 11.56,
+      "ret6m": 35.93,
+      "ret12_1": 94.89,
+      "rs12_1": 83.8,
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "sectorEtf": "IGV",
+      "sectorRS": 94.68,
+      "accel": 2.7,
+      "volExpand": 0.97,
+      "volTrend": 1.21,
+      "ma50": 366.82,
+      "avgVol20": 8317360,
+      "high52w": 432.33,
+      "high3m": 432.33,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 53,
+      "qlibSubs": {
+        "kmid": 54,
+        "breakout": 56,
+        "roc20": 44,
+        "contract": 18,
+        "volExp": 35,
+        "chip": 45,
+        "align": 74,
+        "accel": 99
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1802736000,
+      "daysToEarnings": 77,
+      "shortPctOfFloat": 0.024600001,
+      "shortRatio": 3.27,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2026-01-31 00:00:00",
+          "actual": 1.03,
+          "estimate": 0.93741,
+          "surprisePct": 0.0988
+        },
+        {
+          "qtr": "2026-04-30 00:00:00",
+          "actual": 0.85,
+          "estimate": 0.7972,
+          "surprisePct": 0.066199996
+        },
+        {
+          "qtr": "2026-07-31 00:00:00",
+          "actual": 1.02,
+          "estimate": 0.97745,
+          "surprisePct": 0.0435
+        },
+        {
+          "qtr": "2026-10-31 00:00:00",
+          "actual": 1.05,
+          "estimate": 0.97032,
+          "surprisePct": 0.082100004
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 10,
+        "buy": 33,
+        "hold": 10,
+        "sell": 1,
+        "strongSell": 0
+      },
+      "rsRating": 91,
+      "compositeScore": 78,
+      "epsRevision": {
+        "current": 4.2801,
+        "pct90d": 3.76,
+        "pct30d": 2.3,
+        "pct7d": 2.41
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 37,
+        "down7d": 2,
+        "down30d": 10
+      }
+    },
+    {
+      "symbol": "ALEC",
+      "name": "Alector, Inc.",
+      "price": 2.84,
+      "changePct": 2.53,
+      "ret1m": 28.51,
+      "ret3m": 18.33,
+      "ret6m": 45.64,
+      "ret12_1": 79.67,
+      "rs12_1": 68.58,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 51.75,
+      "accel": 4.66,
+      "volExpand": 1.24,
+      "volTrend": 0.44,
+      "ma50": 2.16,
+      "avgVol20": 2072410,
+      "high52w": 2.89,
+      "high3m": 2.89,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 50,
+      "qlibSubs": {
+        "kmid": 9,
+        "breakout": 86,
+        "roc20": 95,
+        "contract": 10,
+        "volExp": 0,
+        "chip": 99,
+        "align": 99,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1803513600,
+      "daysToEarnings": 86,
+      "shortPctOfFloat": 0.0642,
+      "shortRatio": 4.21,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -0.34,
+          "estimate": -0.36333,
+          "surprisePct": 0.0642
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.21,
+          "estimate": -0.27714,
+          "surprisePct": 0.24229999
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -0.21,
+          "estimate": -0.22833,
+          "surprisePct": 0.080299996
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 1.11,
+          "estimate": 0.062,
+          "surprisePct": 16.9032
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 0,
+        "buy": 4,
+        "hold": 2,
+        "sell": 1,
+        "strongSell": 1
+      },
+      "rsRating": 88,
+      "compositeScore": 78,
+      "epsRevision": {
+        "current": 0.93,
+        "pct90d": 207.72,
+        "pct30d": 284.52,
+        "pct7d": 16.25
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 2,
+        "down7d": 0,
+        "down30d": 0
+      }
+    },
+    {
+      "symbol": "TBPH",
+      "name": "Theravance Biopharma, Inc.",
+      "price": 16.22,
+      "changePct": -1.76,
+      "ret1m": -5.86,
+      "ret3m": -13.77,
+      "ret6m": -9.64,
+      "ret12_1": 87.28,
+      "rs12_1": 76.19,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 59.36,
+      "accel": 1.28,
+      "volExpand": 1.18,
+      "volTrend": 0.77,
+      "ma50": 15.82,
+      "avgVol20": 342720,
+      "high52w": 21.03,
+      "high3m": 20.4,
+      "vcpScore": 4,
+      "vcpDepth": 17,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 17.24,
+      "vcpBaseDays": 37,
+      "vcpPriorPullbackPct": 25.5,
+      "qlibScore": 27,
+      "qlibSubs": {
+        "kmid": 55,
+        "breakout": 0,
+        "roc20": 0,
+        "contract": 80,
+        "volExp": 0,
+        "chip": 30,
+        "align": 50,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1794268800,
+      "daysToEarnings": -21,
+      "shortPctOfFloat": 0.051799998,
+      "shortRatio": 4.54,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-09-30 00:00:00",
+          "actual": 0.0435,
+          "estimate": -0.05,
+          "surprisePct": 1.87
+        },
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 0.059,
+          "estimate": 0.32667,
+          "surprisePct": -0.8194
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 0.0125,
+          "estimate": 0.09,
+          "surprisePct": -0.8611
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 0.1832,
+          "estimate": 0.07,
+          "surprisePct": 1.6171001
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 0,
+        "buy": 0,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 89,
+      "compositeScore": 78,
+      "epsRevision": {
+        "current": 0.21,
+        "pct90d": 0.0,
+        "pct30d": 0.0,
+        "pct7d": 0.0
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 0,
+        "down30d": 0
+      }
+    },
+    {
+      "symbol": "TGTX",
+      "name": "TG Therapeutics, Inc.",
+      "price": 68.89,
+      "changePct": -0.82,
+      "ret1m": 12.6,
+      "ret3m": 22.82,
+      "ret6m": 88.02,
+      "ret12_1": 93.18,
+      "rs12_1": 82.09,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 65.26,
+      "accel": 1.66,
+      "volExpand": 0.97,
+      "volTrend": 1.21,
+      "ma50": 58.87,
+      "avgVol20": 2358485,
+      "high52w": 71.24,
+      "high3m": 71.24,
+      "vcpScore": 3,
+      "vcpDepth": 16,
+      "vcpBaseNumber": 3,
+      "vcpPivot": 71.24,
+      "vcpBaseDays": 14,
+      "vcpPriorPullbackPct": 3.3,
+      "qlibScore": 52,
+      "qlibSubs": {
+        "kmid": 53,
+        "breakout": 77,
+        "roc20": 50,
+        "contract": 32,
+        "volExp": 31,
+        "chip": 71,
+        "align": 99,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1803859200,
+      "daysToEarnings": 90,
+      "shortPctOfFloat": 0.2737,
+      "shortRatio": 14.28,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-09-30 00:00:00",
+          "actual": 0.1609,
+          "estimate": 0.21833,
+          "surprisePct": -0.26299998
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 0.1791,
+          "estimate": 0.27594,
+          "surprisePct": -0.3509
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 0.35,
+          "estimate": 0.2575,
+          "surprisePct": 0.35919997
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 5,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 1
+      },
+      "rsRating": 90,
+      "compositeScore": 77,
+      "epsRevision": {
+        "current": 0.82,
+        "pct90d": -17.73,
+        "pct30d": -13.68,
+        "pct7d": -15.46
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 3,
+        "down30d": 3
+      }
+    },
+    {
+      "symbol": "RLAY",
+      "name": "Relay Therapeutics, Inc.",
+      "price": 18.99,
+      "changePct": 1.99,
+      "ret1m": 3.49,
+      "ret3m": 2.7,
+      "ret6m": 20.96,
+      "ret12_1": 147.97,
+      "rs12_1": 136.88,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 120.05,
+      "accel": null,
+      "volExpand": 0.96,
+      "volTrend": 1.07,
+      "ma50": 18.05,
+      "avgVol20": 2799335,
+      "high52w": 21.27,
+      "high3m": 20.96,
+      "vcpScore": 4,
+      "vcpDepth": 15,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 19.18,
+      "vcpBaseDays": 5,
+      "vcpPriorPullbackPct": 20.8,
+      "qlibScore": 27,
+      "qlibSubs": {
+        "kmid": 47,
+        "breakout": 37,
+        "roc20": 24,
+        "contract": 17,
+        "volExp": 11,
+        "chip": 27,
+        "align": 50,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1803513600,
+      "daysToEarnings": 86,
+      "shortPctOfFloat": 0.2349,
+      "shortRatio": 17.75,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -0.31,
+          "estimate": -0.39586,
+          "surprisePct": 0.2169
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.41,
+          "estimate": -0.3565,
+          "surprisePct": -0.15010001
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -0.41,
+          "estimate": -0.39274,
+          "surprisePct": -0.043899998
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -0.37,
+          "estimate": -0.39831,
+          "surprisePct": 0.071100004
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 3,
+        "buy": 9,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 95,
+      "compositeScore": 77,
+      "epsRevision": {
+        "current": -1.5559,
+        "pct90d": 3.71,
+        "pct30d": 3.58,
+        "pct7d": 0.0
+      },
+      "epsRevisionCounts": {
+        "up7d": 4,
+        "up30d": 4,
+        "down7d": 1,
+        "down30d": 1
+      }
+    },
+    {
+      "symbol": "KOD",
+      "name": "Kodiak Sciences Inc",
+      "price": 118.26,
+      "changePct": 6.05,
+      "ret1m": 19.24,
+      "ret3m": 219.1,
+      "ret6m": 255.99,
+      "ret12_1": 352.05,
+      "rs12_1": 340.96,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 324.13,
+      "accel": 0.26,
+      "volExpand": 1.02,
+      "volTrend": 0.78,
+      "ma50": 91.05,
+      "avgVol20": 823000,
+      "high52w": 118.47,
+      "high3m": 118.47,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 59,
+      "qlibSubs": {
+        "kmid": 88,
+        "breakout": 98,
+        "roc20": 69,
+        "contract": 16,
+        "volExp": 0,
+        "chip": 99,
+        "align": 99,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1806364800,
+      "daysToEarnings": 119,
+      "shortPctOfFloat": 0.1881,
+      "shortRatio": 8.09,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -1.04,
+          "estimate": -1.05315,
+          "surprisePct": 0.0125
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.94,
+          "estimate": -1.01146,
+          "surprisePct": 0.070700005
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -1.05,
+          "estimate": -0.95588,
+          "surprisePct": -0.098500006
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -1.05,
+          "estimate": -1.01066,
+          "surprisePct": -0.038900003
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 5,
+        "hold": 1,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 99,
+      "compositeScore": 77,
+      "epsRevision": {
+        "current": -4.0004,
+        "pct90d": -1.26,
+        "pct30d": -0.49,
+        "pct7d": -0.49
+      },
+      "epsRevisionCounts": {
+        "up7d": 2,
+        "up30d": 2,
+        "down7d": 0,
+        "down30d": 0
+      }
+    },
+    {
+      "symbol": "FOLD",
+      "name": "FOLD",
+      "price": 14.49,
+      "changePct": 0,
+      "ret1m": 0.56,
+      "ret3m": 1.4,
+      "ret6m": 67.13,
+      "ret12_1": 124.11,
+      "rs12_1": 113.01,
+      "sector": null,
+      "industry": null,
+      "sectorEtf": null,
+      "sectorRS": null,
+      "accel": null,
+      "volExpand": 0.94,
+      "volTrend": 0.81,
+      "ma50": 14.4,
+      "avgVol20": 2696205,
+      "high52w": 14.5,
+      "high3m": 14.5,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 51,
+      "qlibSubs": {
+        "kmid": 39,
+        "breakout": 99,
+        "roc20": 16,
+        "contract": 99,
+        "volExp": 0,
+        "chip": 6,
+        "align": 99,
+        "accel": null
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": null,
+      "daysToEarnings": null,
+      "shortPctOfFloat": null,
+      "shortRatio": null,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [],
+      "recommendation": null,
+      "rsRating": 94,
+      "compositeScore": 76,
+      "epsRevision": null,
+      "epsRevisionCounts": null
+    },
+    {
+      "symbol": "FOSL",
+      "name": "Fossil Group, Inc.",
+      "price": 9.25,
+      "changePct": 7.43,
+      "ret1m": 39.31,
+      "ret3m": 89.55,
+      "ret6m": 122.89,
+      "ret12_1": 112.14,
+      "rs12_1": 101.05,
+      "sector": "Consumer Cyclical",
+      "industry": "Footwear & Accessories",
+      "sectorEtf": "XLY",
+      "sectorRS": 114.61,
+      "accel": 1.32,
+      "volExpand": 0.71,
+      "volTrend": 1.38,
+      "ma50": 7.22,
+      "avgVol20": 1565185,
+      "high52w": 10.55,
+      "high3m": 10.55,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 55,
+      "qlibSubs": {
+        "kmid": 59,
+        "breakout": 18,
+        "roc20": 99,
+        "contract": 0,
+        "volExp": 67,
+        "chip": 69,
+        "align": 99,
+        "accel": 31
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1804636800,
+      "daysToEarnings": 99,
+      "shortPctOfFloat": 0.09,
+      "shortRatio": 4.28,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -0.33,
+          "estimate": -0.005,
+          "surprisePct": -65.0
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.03,
+          "estimate": -0.285,
+          "surprisePct": 0.8947
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -0.13,
+          "estimate": -0.42,
+          "surprisePct": 0.6905
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 0.23,
+          "estimate": 0.06,
+          "surprisePct": 2.8332999
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 3,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 93,
+      "compositeScore": 76,
+      "epsRevision": {
+        "current": -2.515,
+        "pct90d": -383.65,
+        "pct30d": -57.19,
+        "pct7d": -57.19
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 1,
+        "down30d": 1
+      }
+    },
+    {
+      "symbol": "DAWN",
+      "name": "DAWN",
+      "price": 21.53,
+      "changePct": 0,
+      "ret1m": 0.61,
+      "ret3m": 78.97,
+      "ret6m": 192.53,
+      "ret12_1": 242.4,
+      "rs12_1": 231.31,
+      "sector": null,
+      "industry": null,
+      "sectorEtf": null,
+      "sectorRS": null,
+      "accel": 0.02,
+      "volExpand": 0.99,
+      "volTrend": 0.28,
+      "ma50": 18.42,
+      "avgVol20": 1356682,
+      "high52w": 21.53,
+      "high3m": 21.53,
+      "vcpScore": 4,
+      "vcpDepth": 2,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 21.53,
+      "vcpBaseDays": 35,
+      "vcpPriorPullbackPct": -60.8,
+      "qlibScore": 59,
+      "qlibSubs": {
+        "kmid": 57,
+        "breakout": 99,
+        "roc20": 16,
+        "contract": 99,
+        "volExp": 0,
+        "chip": 99,
+        "align": 99,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": null,
+      "daysToEarnings": null,
+      "shortPctOfFloat": null,
+      "shortRatio": null,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [],
+      "recommendation": null,
+      "rsRating": 98,
+      "compositeScore": 76,
+      "epsRevision": null,
+      "epsRevisionCounts": null
+    },
+    {
+      "symbol": "CAKE",
+      "name": "The Cheesecake Factory Incorpor",
+      "price": 111.6,
+      "changePct": 0.36,
+      "ret1m": -0.92,
+      "ret3m": 2.99,
+      "ret6m": 73.05,
+      "ret12_1": 137.74,
+      "rs12_1": 126.65,
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "sectorEtf": "XLY",
+      "sectorRS": 140.21,
+      "accel": null,
+      "volExpand": 0.72,
+      "volTrend": 0.93,
+      "ma50": 109.79,
+      "avgVol20": 1354955,
+      "high52w": 120.78,
+      "high3m": 120.78,
+      "vcpScore": 4,
+      "vcpDepth": 15,
+      "vcpBaseNumber": 2,
+      "vcpPivot": 120.78,
+      "vcpBaseDays": 22,
+      "vcpPriorPullbackPct": 11.2,
+      "qlibScore": 34,
+      "qlibSubs": {
+        "kmid": 43,
+        "breakout": 49,
+        "roc20": 12,
+        "contract": 34,
+        "volExp": 4,
+        "chip": 57,
+        "align": 74,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1802822400,
+      "daysToEarnings": 78,
+      "shortPctOfFloat": 0.3745,
+      "shortRatio": 6.45,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 1.0,
+          "estimate": 0.98556,
+          "surprisePct": 0.0147
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 1.05,
+          "estimate": 1.01459,
+          "surprisePct": 0.0349
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 1.44,
+          "estimate": 1.18119,
+          "surprisePct": 0.2191
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 1.02,
+          "estimate": 0.9572,
+          "surprisePct": 0.0656
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 0,
+        "buy": 4,
+        "hold": 13,
+        "sell": 1,
+        "strongSell": 1
+      },
+      "rsRating": 95,
+      "compositeScore": 75,
+      "epsRevision": {
+        "current": 4.7053,
+        "pct90d": 4.71,
+        "pct30d": 2.78,
+        "pct7d": 0.03
+      },
+      "epsRevisionCounts": {
+        "up7d": 8,
+        "up30d": 11,
+        "down7d": 4,
+        "down30d": 1
+      }
+    },
+    {
+      "symbol": "MITK",
+      "name": "Mitek Systems, Inc.",
+      "price": 17.87,
+      "changePct": -1.65,
+      "ret1m": -1.11,
+      "ret3m": 0.17,
+      "ret6m": 1.71,
+      "ret12_1": 101.45,
+      "rs12_1": 90.36,
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "sectorEtf": "IGV",
+      "sectorRS": 101.24,
+      "accel": null,
+      "volExpand": 0.91,
+      "volTrend": 1.1,
+      "ma50": 17.52,
+      "avgVol20": 649755,
+      "high52w": 21.05,
+      "high3m": 19.34,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 27,
+      "qlibSubs": {
+        "kmid": 36,
+        "breakout": 49,
+        "roc20": 11,
+        "contract": 17,
+        "volExp": 12,
+        "chip": 15,
+        "align": 74,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1796860800,
+      "daysToEarnings": 9,
+      "shortPctOfFloat": 0.090900004,
+      "shortRatio": 6.9,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-09-30 00:00:00",
+          "actual": 0.24,
+          "estimate": 0.18,
+          "surprisePct": 0.33330002
+        },
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 0.26,
+          "estimate": 0.182,
+          "surprisePct": 0.4286
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 0.38,
+          "estimate": 0.355,
+          "surprisePct": 0.0704
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 0.34,
+          "estimate": 0.276,
+          "surprisePct": 0.2319
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 4,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 91,
+      "compositeScore": 74,
+      "epsRevision": {
+        "current": 1.15,
+        "pct90d": 3.23,
+        "pct30d": 0.0,
+        "pct7d": 0.0
+      },
+      "epsRevisionCounts": {
+        "up7d": 1,
+        "up30d": 1,
+        "down7d": 1,
+        "down30d": 1
+      }
+    },
+    {
+      "symbol": "NVCT",
+      "name": "Nuvectis Pharma, Inc.",
+      "price": 21.92,
+      "changePct": 0.6,
+      "ret1m": 18.61,
+      "ret3m": -4.94,
+      "ret6m": 130.49,
+      "ret12_1": 211.11,
+      "rs12_1": 200.02,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": 183.19,
+      "accel": -3,
+      "volExpand": 0.78,
+      "volTrend": 1.13,
+      "ma50": 20.13,
+      "avgVol20": 222415,
+      "high52w": 29.27,
+      "high3m": 25.19,
+      "vcpScore": 4,
+      "vcpDepth": 17,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 22.28,
+      "vcpBaseDays": 7,
+      "vcpPriorPullbackPct": 14.2,
+      "qlibScore": 33,
+      "qlibSubs": {
+        "kmid": 32,
+        "breakout": 13,
+        "roc20": 67,
+        "contract": 16,
+        "volExp": 21,
+        "chip": 40,
+        "align": 74,
+        "accel": 0
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1802217600,
+      "daysToEarnings": 71,
+      "shortPctOfFloat": 0.1062,
+      "shortRatio": 12.18,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -0.31,
+          "estimate": -0.308,
+          "surprisePct": -0.0064999997
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.26,
+          "estimate": -0.314,
+          "surprisePct": 0.172
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -0.3,
+          "estimate": -0.262,
+          "surprisePct": -0.145
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -1.02,
+          "estimate": -0.24167,
+          "surprisePct": -3.2206
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 2,
+        "buy": 4,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 97,
+      "compositeScore": 73,
+      "epsRevision": {
+        "current": -2.0333,
+        "pct90d": -102.52,
+        "pct30d": -94.89,
+        "pct7d": -94.89
+      },
+      "epsRevisionCounts": {
+        "up7d": 1,
+        "up30d": 2,
+        "down7d": 1,
+        "down30d": 0
+      }
+    },
+    {
+      "symbol": "OGN",
+      "name": "Organon & Co.",
+      "price": 13.92,
+      "changePct": 0.51,
+      "ret1m": 0.58,
+      "ret3m": 1.16,
+      "ret6m": 4.04,
+      "ret12_1": 82.11,
+      "rs12_1": 71.01,
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "sectorEtf": "XLV",
+      "sectorRS": 63.06,
+      "accel": null,
+      "volExpand": 0.97,
+      "volTrend": 1.17,
+      "ma50": 13.8,
+      "avgVol20": 3219690,
+      "high52w": 13.94,
+      "high3m": 13.94,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 54,
+      "qlibSubs": {
+        "kmid": 38,
+        "breakout": 98,
+        "roc20": 16,
+        "contract": 99,
+        "volExp": 25,
+        "chip": 26,
+        "align": 74,
+        "accel": null
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1802304000,
+      "daysToEarnings": 72,
+      "shortPctOfFloat": 0.08930001,
+      "shortRatio": 7.92,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-09-30 00:00:00",
+          "actual": 1.01,
+          "estimate": 0.93126,
+          "surprisePct": 0.0846
+        },
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 0.63,
+          "estimate": 0.72696,
+          "surprisePct": -0.13340001
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 0.71,
+          "estimate": 0.85353,
+          "surprisePct": -0.1682
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 0.94,
+          "estimate": 0.94645,
+          "surprisePct": -0.0068
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 0,
+        "buy": 0,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 1
+      },
+      "rsRating": 89,
+      "compositeScore": 73,
+      "epsRevision": {
+        "current": 3.4361,
+        "pct90d": -5.11,
+        "pct30d": 0.09,
+        "pct7d": 2.31
+      },
+      "epsRevisionCounts": {
+        "up7d": 0,
+        "up30d": 0,
+        "down7d": 1,
+        "down30d": 1
+      }
+    },
+    {
+      "symbol": "TRGP",
+      "name": "Targa Resources, Inc.",
+      "price": 289.83,
+      "changePct": 3.31,
+      "ret1m": -7.99,
+      "ret3m": -2.1,
+      "ret6m": 10.08,
+      "ret12_1": 78.28,
+      "rs12_1": 67.19,
+      "sector": "Energy",
+      "industry": "Oil & Gas Midstream",
+      "sectorEtf": "XLE",
+      "sectorRS": 24.93,
+      "accel": null,
+      "volExpand": 1.12,
+      "volTrend": 1.15,
+      "ma50": 288.09,
+      "avgVol20": 1492315,
+      "high52w": 316.6,
+      "high3m": 316.6,
+      "vcpScore": 1,
+      "vcpDepth": 15,
+      "vcpBaseNumber": 6,
+      "vcpPivot": 301.02,
+      "vcpBaseDays": 19,
+      "vcpPriorPullbackPct": 17.5,
+      "qlibScore": 29,
+      "qlibSubs": {
+        "kmid": 29,
+        "breakout": 43,
+        "roc20": 0,
+        "contract": 42,
+        "volExp": 28,
+        "chip": 34,
+        "align": 25,
+        "accel": null
+      },
+      "isLeader": true,
+      "isDiscovery": false,
+      "earningsDate": 1802908800,
+      "daysToEarnings": 79,
+      "shortPctOfFloat": 0.0325,
+      "shortRatio": 4.54,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 2.6855,
+          "estimate": 2.39517,
+          "surprisePct": 0.121199995
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 2.7572,
+          "estimate": 2.56733,
+          "surprisePct": 0.074
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 3.2462,
+          "estimate": 2.84124,
+          "surprisePct": 0.1425
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 2.9614,
+          "estimate": 2.85849,
+          "surprisePct": 0.036
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 6,
+        "buy": 16,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "rsRating": 88,
+      "compositeScore": 73,
+      "epsRevision": {
+        "current": 11.7555,
+        "pct90d": 1.15,
+        "pct30d": 0.56,
+        "pct7d": -0.83
+      },
+      "epsRevisionCounts": {
+        "up7d": 1,
+        "up30d": 1,
+        "down7d": 0,
+        "down30d": 1
+      }
+    },
+    {
       "symbol": "CNTA",
       "name": "CNTA",
       "price": 39.59,
@@ -1868,7 +2056,7 @@
       "ret3m": 58.74,
       "ret6m": 52.45,
       "ret12_1": 217.03,
-      "rs12_1": 204.01,
+      "rs12_1": 205.94,
       "sector": null,
       "industry": null,
       "sectorEtf": null,
@@ -1907,205 +2095,308 @@
       "recentDowngrades": [],
       "surpriseHistory": [],
       "recommendation": null,
-      "rsRating": 96,
+      "rsRating": 97,
       "compositeScore": 73,
       "epsRevision": null,
       "epsRevisionCounts": null
     },
     {
-      "symbol": "TGTX",
-      "name": "TG Therapeutics, Inc.",
-      "price": 68.37,
-      "changePct": -2.51,
-      "ret1m": 19.11,
-      "ret3m": 26.78,
-      "ret6m": 80.21,
-      "ret12_1": 72.58,
-      "rs12_1": 59.57,
+      "symbol": "RCEL",
+      "name": "Avita Medical, Inc.",
+      "price": 16.64,
+      "changePct": 3.23,
+      "ret1m": 6.33,
+      "ret3m": 65.24,
+      "ret6m": 297.14,
+      "ret12_1": 335.93,
+      "rs12_1": 324.84,
       "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "sectorEtf": "IBB",
-      "sectorRS": 48.12,
-      "accel": 2.14,
-      "volExpand": 0.96,
-      "volTrend": 1.24,
-      "ma50": 58.37,
-      "avgVol20": 2398279,
-      "high52w": 71.24,
-      "high3m": 71.24,
-      "vcpScore": 3,
-      "vcpDepth": 16,
-      "vcpBaseNumber": 3,
-      "vcpPivot": 71.24,
-      "vcpBaseDays": 12,
-      "vcpPriorPullbackPct": 3.3,
-      "qlibScore": null,
-      "qlibSubs": null,
-      "isLeader": true,
-      "isDiscovery": false,
-      "earningsDate": 1794182400,
-      "daysToEarnings": -19,
-      "shortPctOfFloat": 0.2737,
-      "shortRatio": 14.28,
-      "recentUpgrades": [],
-      "recentDowngrades": [],
-      "surpriseHistory": [
-        {
-          "qtr": "2025-09-30 00:00:00",
-          "actual": 0.1609,
-          "estimate": 0.21833,
-          "surprisePct": -0.26299998
-        },
-        {
-          "qtr": "2026-03-31 00:00:00",
-          "actual": 0.1791,
-          "estimate": 0.27594,
-          "surprisePct": -0.3509
-        },
-        {
-          "qtr": "2026-09-30 00:00:00",
-          "actual": 0.35,
-          "estimate": 0.2575,
-          "surprisePct": 0.35919997
-        }
-      ],
-      "recommendation": {
-        "strongBuy": 1,
-        "buy": 5,
-        "hold": 0,
-        "sell": 0,
-        "strongSell": 1
-      },
-      "rsRating": 85,
-      "compositeScore": 72,
-      "epsRevision": {
-        "current": 0.82,
-        "pct90d": -17.73,
-        "pct30d": -13.68,
-        "pct7d": -15.46
-      },
-      "epsRevisionCounts": {
-        "up7d": 0,
-        "up30d": 0,
-        "down7d": 3,
-        "down30d": 3
-      }
-    },
-    {
-      "symbol": "DIOD",
-      "name": "Diodes Incorporated",
-      "price": 100.04,
-      "changePct": -3.48,
-      "ret1m": 5.48,
-      "ret3m": 48.12,
-      "ret6m": 122.31,
-      "ret12_1": 95.06,
-      "rs12_1": 82.05,
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "sectorEtf": "SMH",
-      "sectorRS": 33.92,
-      "accel": 0.34,
-      "volExpand": 1.07,
-      "volTrend": 1.13,
-      "ma50": 85.38,
-      "avgVol20": 724625,
-      "high52w": 117.8,
-      "high3m": 117.8,
-      "vcpScore": 1,
-      "vcpDepth": 17,
-      "vcpBaseNumber": 4,
-      "vcpPivot": 113.89,
+      "industry": "Medical Devices",
+      "sectorEtf": "XLV",
+      "sectorRS": 316.88,
+      "accel": 0.29,
+      "volExpand": 0.65,
+      "volTrend": 1.15,
+      "ma50": 14.54,
+      "avgVol20": 572620,
+      "high52w": 18.43,
+      "high3m": 18.43,
+      "vcpScore": 4,
+      "vcpDepth": 13,
+      "vcpBaseNumber": 1,
+      "vcpPivot": 16.91,
       "vcpBaseDays": 6,
-      "vcpPriorPullbackPct": 17.2,
-      "qlibScore": 50,
+      "vcpPriorPullbackPct": 19,
+      "qlibScore": 49,
       "qlibSubs": {
-        "kmid": 65,
-        "breakout": 0,
-        "roc20": 30,
-        "contract": 34,
-        "volExp": 39,
-        "chip": 86,
-        "align": 50,
-        "accel": 99
+        "kmid": 64,
+        "breakout": 35,
+        "roc20": 32,
+        "contract": 24,
+        "volExp": 19,
+        "chip": 84,
+        "align": 74,
+        "accel": 62
       },
       "isLeader": true,
       "isDiscovery": false,
-      "earningsDate": 1802131200,
-      "daysToEarnings": 73,
-      "shortPctOfFloat": 0.0749,
-      "shortRatio": 3.64,
+      "earningsDate": 1802304000,
+      "daysToEarnings": 72,
+      "shortPctOfFloat": 0.0701,
+      "shortRatio": 4.0,
       "recentUpgrades": [],
       "recentDowngrades": [],
       "surpriseHistory": [
         {
           "qtr": "2025-12-31 00:00:00",
-          "actual": 0.34,
-          "estimate": 0.27333,
-          "surprisePct": 0.2439
+          "actual": -0.38,
+          "estimate": -0.36833,
+          "surprisePct": -0.0317
         },
         {
           "qtr": "2026-03-31 00:00:00",
-          "actual": 0.43,
-          "estimate": 0.33,
-          "surprisePct": 0.303
+          "actual": -0.35,
+          "estimate": -0.2725,
+          "surprisePct": -0.28440002
         },
         {
           "qtr": "2026-06-30 00:00:00",
-          "actual": 0.7,
-          "estimate": 0.605,
-          "surprisePct": 0.157
+          "actual": -0.25,
+          "estimate": -0.2705,
+          "surprisePct": 0.0758
         },
         {
           "qtr": "2026-09-30 00:00:00",
-          "actual": 1.18,
-          "estimate": 1.0525,
-          "surprisePct": 0.12109999
+          "actual": -0.2,
+          "estimate": null,
+          "surprisePct": null
         }
       ],
       "recommendation": {
-        "strongBuy": 1,
-        "buy": 4,
+        "strongBuy": 0,
+        "buy": 3,
         "hold": 0,
         "sell": 0,
         "strongSell": 0
       },
-      "rsRating": 90,
+      "rsRating": 98,
       "compositeScore": 72,
       "epsRevision": {
-        "current": 3.656,
-        "pct90d": 13.36,
-        "pct30d": 13.81,
-        "pct7d": 0.03
+        "current": null,
+        "pct90d": null,
+        "pct30d": null,
+        "pct7d": null
+      },
+      "epsRevisionCounts": null
+    }
+  ],
+  "discoveries": [
+    {
+      "symbol": "BILL",
+      "name": "BILL Holdings, Inc.",
+      "price": 62.05,
+      "changePct": 0.52,
+      "ret1m": 28.44,
+      "ret3m": 30.3,
+      "ret6m": 61.29,
+      "ret12_1": -4.66,
+      "rs12_1": -15.75,
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "sectorEtf": "IGV",
+      "sectorRS": -4.87,
+      "accel": 2.82,
+      "volExpand": 1.4,
+      "volTrend": 1.58,
+      "ma50": 50.52,
+      "avgVol20": 5021780,
+      "high52w": 66.58,
+      "high3m": 66.58,
+      "vcpScore": 4,
+      "vcpDepth": 8,
+      "vcpBaseNumber": 2,
+      "vcpPivot": 66.58,
+      "vcpBaseDays": 8,
+      "vcpPriorPullbackPct": 6.2,
+      "qlibScore": 55,
+      "qlibSubs": {
+        "kmid": 54,
+        "breakout": 54,
+        "roc20": 95,
+        "contract": 32,
+        "volExp": 99,
+        "chip": 29,
+        "align": 74,
+        "accel": 0
+      },
+      "isLeader": false,
+      "isDiscovery": true,
+      "earningsDate": 1801699200,
+      "daysToEarnings": 65,
+      "shortPctOfFloat": 0.17709999,
+      "shortRatio": 7.15,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 0.64,
+          "estimate": 0.5605,
+          "surprisePct": 0.1418
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 0.68,
+          "estimate": 0.55219,
+          "surprisePct": 0.2315
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 0.84,
+          "estimate": 0.70893,
+          "surprisePct": 0.1849
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 1.18,
+          "estimate": 0.97739,
+          "surprisePct": 0.20729999
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 0,
+        "hold": 19,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "discoScore": 61,
+      "epsRevision": {
+        "current": 4.1052,
+        "pct90d": 10.03,
+        "pct30d": 10.07,
+        "pct7d": 0.2
       },
       "epsRevisionCounts": {
-        "up7d": 2,
-        "up30d": 2,
+        "up7d": 9,
+        "up30d": 10,
+        "down7d": 0,
+        "down30d": 0
+      }
+    },
+    {
+      "symbol": "SMMT",
+      "name": "Summit Therapeutics Inc.",
+      "price": 20.41,
+      "changePct": 92,
+      "ret1m": 27.32,
+      "ret3m": 44.14,
+      "ret6m": 37.35,
+      "ret12_1": -7.13,
+      "rs12_1": -18.22,
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "sectorEtf": "IBB",
+      "sectorRS": null,
+      "accel": 1.86,
+      "volExpand": 1.66,
+      "volTrend": 1.32,
+      "ma50": 15.22,
+      "avgVol20": 9997330,
+      "high52w": 29.23,
+      "high3m": 20.6,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "qlibScore": 45,
+      "qlibSubs": {
+        "kmid": 9,
+        "breakout": 93,
+        "roc20": 91,
+        "contract": 0,
+        "volExp": 47,
+        "chip": 72,
+        "align": 50,
+        "accel": 0
+      },
+      "isLeader": false,
+      "isDiscovery": true,
+      "earningsDate": 1803254400,
+      "daysToEarnings": 83,
+      "shortPctOfFloat": 0.2552,
+      "shortRatio": 8.24,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": -0.21477,
+          "estimate": -0.01445,
+          "surprisePct": -13.863001
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": -0.17674,
+          "estimate": -0.2061,
+          "surprisePct": 0.1425
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": -0.21041,
+          "estimate": -0.21482,
+          "surprisePct": 0.020499999
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": -0.19309,
+          "estimate": -0.20817,
+          "surprisePct": 0.072399996
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 10,
+        "hold": 5,
+        "sell": 0,
+        "strongSell": 1
+      },
+      "discoScore": 55,
+      "epsRevision": {
+        "current": -0.7781,
+        "pct90d": 8.95,
+        "pct30d": 7.43,
+        "pct7d": -0.96
+      },
+      "epsRevisionCounts": {
+        "up7d": 4,
+        "up30d": 6,
         "down7d": 0,
         "down30d": 0
       }
     }
   ],
-  "discoveries": [],
   "tripleResonance": [
     {
-      "symbol": "DOCN",
-      "name": "DigitalOcean Holdings, Inc.",
-      "price": 154.87,
+      "symbol": "RLAY",
+      "name": "Relay Therapeutics, Inc.",
+      "price": 18.99,
       "rsRating": 95,
-      "compositeScore": 78,
-      "daysToEarnings": 87,
+      "compositeScore": 77,
+      "daysToEarnings": 86,
       "vcpScore": 4,
       "recentUpgradeCount": 0,
-      "epsRevisionPct30d": 12.42,
-      "epsRevisionNet7d": 11,
+      "epsRevisionPct30d": 3.58,
+      "epsRevisionNet7d": 3,
       "isDiscovery": false,
       "stars": 4,
       "reasons": [
-        "VCP 4/6 (\u57fa\u5e95 2)",
+        "VCP 4/6 (\u57fa\u5e95 1)",
         "RS 95",
-        "EPS \u9810\u4f30\u4e0a\u4fee +12.4%/30d",
-        "\u5206\u6790\u5e2b\u9810\u4f30\u6de8\u4e0a\u4fee +11/7d"
+        "EPS \u9810\u4f30\u4e0a\u4fee +3.6%/30d",
+        "\u5206\u6790\u5e2b\u9810\u4f30\u6de8\u4e0a\u4fee +3/7d"
       ]
     }
   ]
