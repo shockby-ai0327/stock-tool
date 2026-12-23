@@ -1,42 +1,6 @@
 {
   "signals": [
     {
-      "id": "earnings_play_2026-05-18_VSAT",
-      "type": "earnings_play",
-      "symbol": "VSAT",
-      "triggeredAt": "2026-05-18T14:58:44.186Z",
-      "entryPrice": 69.91,
-      "exitPrice": 69.91,
-      "exitDate": "2026-07-17T15:04:13.992Z",
-      "stopLoss": 64.3172,
-      "target": 80.3965,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-18_INTC",
-      "type": "rs_leader",
-      "symbol": "INTC",
-      "triggeredAt": "2026-05-18T15:36:31.853Z",
-      "entryPrice": 106.88,
-      "exitPrice": 140.807,
-      "exitDate": "2026-06-30T18:34:07.963Z",
-      "stopLoss": 98.3296,
-      "target": 122.912,
-      "status": "hit_target"
-    },
-    {
-      "id": "triple_resonance_2026-05-18_INTC",
-      "type": "triple_resonance",
-      "symbol": "INTC",
-      "triggeredAt": "2026-05-18T15:36:31.853Z",
-      "entryPrice": 106.88,
-      "exitPrice": 140.807,
-      "exitDate": "2026-06-30T18:34:07.963Z",
-      "stopLoss": 98.3296,
-      "target": 122.912,
-      "status": "hit_target"
-    },
-    {
       "id": "rs_leader_2026-05-18_IREN",
       "type": "rs_leader",
       "symbol": "IREN",
@@ -119998,6 +119962,42 @@
       "exitDate": null,
       "stopLoss": 19.1728,
       "target": 23.966,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-23_MBX",
+      "type": "rs_leader",
+      "symbol": "MBX",
+      "triggeredAt": "2026-12-23T23:54:44.599Z",
+      "entryPrice": 69.39,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 63.8388,
+      "target": 79.7985,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-23_AMWL",
+      "type": "rs_leader",
+      "symbol": "AMWL",
+      "triggeredAt": "2026-12-23T23:54:44.599Z",
+      "entryPrice": 12.51,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 11.5092,
+      "target": 14.3865,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-23_AMWL",
+      "type": "vcp_breakout",
+      "symbol": "AMWL",
+      "triggeredAt": "2026-12-23T23:54:44.599Z",
+      "entryPrice": 12.51,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 11.5092,
+      "target": 14.3865,
       "status": "open"
     }
   ]
