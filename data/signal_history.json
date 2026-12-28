@@ -1,558 +1,6 @@
 {
   "signals": [
     {
-      "id": "triple_resonance_2026-05-20_SITM",
-      "type": "triple_resonance",
-      "symbol": "SITM",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 691.96,
-      "exitPrice": 691.96,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 636.6032,
-      "target": 795.754,
-      "status": "timed_out"
-    },
-    {
-      "id": "triple_resonance_2026-05-20_TTMI",
-      "type": "triple_resonance",
-      "symbol": "TTMI",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 169.81,
-      "exitPrice": 169.81,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 156.2252,
-      "target": 195.2815,
-      "status": "timed_out"
-    },
-    {
-      "id": "triple_resonance_2026-05-20_LITE",
-      "type": "triple_resonance",
-      "symbol": "LITE",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 867.34,
-      "exitPrice": 867.34,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 797.9528,
-      "target": 997.441,
-      "status": "timed_out"
-    },
-    {
-      "id": "triple_resonance_2026-05-20_DOCN",
-      "type": "triple_resonance",
-      "symbol": "DOCN",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 160.38,
-      "exitPrice": 160.38,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 147.5496,
-      "target": 184.437,
-      "status": "timed_out"
-    },
-    {
-      "id": "triple_resonance_2026-05-20_LRCX",
-      "type": "triple_resonance",
-      "symbol": "LRCX",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 291.42,
-      "exitPrice": 363.78,
-      "exitDate": "2026-07-02T15:43:29.525Z",
-      "stopLoss": 268.1064,
-      "target": 335.133,
-      "status": "hit_target"
-    },
-    {
-      "id": "vcp_breakout_2026-05-20_IRWD",
-      "type": "vcp_breakout",
-      "symbol": "IRWD",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 3.8,
-      "exitPrice": 3.8,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 3.496,
-      "target": 4.37,
-      "status": "timed_out"
-    },
-    {
-      "id": "vcp_breakout_2026-05-20_RLAY",
-      "type": "vcp_breakout",
-      "symbol": "RLAY",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 12.98,
-      "exitPrice": 12.98,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 11.9416,
-      "target": 14.927,
-      "status": "timed_out"
-    },
-    {
-      "id": "earnings_play_2026-05-20_VSAT",
-      "type": "earnings_play",
-      "symbol": "VSAT",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 74.33,
-      "exitPrice": 74.33,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 68.3836,
-      "target": 85.4795,
-      "status": "timed_out"
-    },
-    {
-      "id": "vcp_breakout_2026-05-20_TTMI",
-      "type": "vcp_breakout",
-      "symbol": "TTMI",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 169.81,
-      "exitPrice": 169.81,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 156.2252,
-      "target": 195.2815,
-      "status": "timed_out"
-    },
-    {
-      "id": "vcp_breakout_2026-05-20_DOCN",
-      "type": "vcp_breakout",
-      "symbol": "DOCN",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 160.38,
-      "exitPrice": 160.38,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 147.5496,
-      "target": 184.437,
-      "status": "timed_out"
-    },
-    {
-      "id": "vcp_breakout_2026-05-20_LRCX",
-      "type": "vcp_breakout",
-      "symbol": "LRCX",
-      "triggeredAt": "2026-05-20T16:42:08.697Z",
-      "entryPrice": 291.42,
-      "exitPrice": 363.78,
-      "exitDate": "2026-07-02T15:43:29.525Z",
-      "stopLoss": 268.1064,
-      "target": 335.133,
-      "status": "hit_target"
-    },
-    {
-      "id": "rs_leader_2026-05-20_RLMD",
-      "type": "rs_leader",
-      "symbol": "RLMD",
-      "triggeredAt": "2026-05-20T19:19:54.600Z",
-      "entryPrice": 7.05,
-      "exitPrice": 7.05,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 6.486,
-      "target": 8.1075,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-20_IREN",
-      "type": "rs_leader",
-      "symbol": "IREN",
-      "triggeredAt": "2026-05-20T19:19:54.600Z",
-      "entryPrice": 52.65,
-      "exitPrice": 52.65,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 48.438,
-      "target": 60.5475,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-20_AMAT",
-      "type": "rs_leader",
-      "symbol": "AMAT",
-      "triggeredAt": "2026-05-20T19:19:54.600Z",
-      "entryPrice": 424.6,
-      "exitPrice": 424.6,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 390.632,
-      "target": 488.29,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-20_NRGV",
-      "type": "rs_leader",
-      "symbol": "NRGV",
-      "triggeredAt": "2026-05-20T19:19:54.600Z",
-      "entryPrice": 4.79,
-      "exitPrice": 4.79,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 4.4068,
-      "target": 5.5085,
-      "status": "timed_out"
-    },
-    {
-      "id": "triple_resonance_2026-05-20_AMAT",
-      "type": "triple_resonance",
-      "symbol": "AMAT",
-      "triggeredAt": "2026-05-20T19:19:54.600Z",
-      "entryPrice": 424.6,
-      "exitPrice": 424.6,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 390.632,
-      "target": 488.29,
-      "status": "timed_out"
-    },
-    {
-      "id": "vcp_breakout_2026-05-20_AMAT",
-      "type": "vcp_breakout",
-      "symbol": "AMAT",
-      "triggeredAt": "2026-05-20T19:19:54.600Z",
-      "entryPrice": 424.6,
-      "exitPrice": 424.6,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 390.632,
-      "target": 488.29,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-20_TSEM",
-      "type": "rs_leader",
-      "symbol": "TSEM",
-      "triggeredAt": "2026-05-20T21:26:17.532Z",
-      "entryPrice": 264.48,
-      "exitPrice": 264.48,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 243.3216,
-      "target": 304.152,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-20_URGN",
-      "type": "rs_leader",
-      "symbol": "URGN",
-      "triggeredAt": "2026-05-20T21:26:17.532Z",
-      "entryPrice": 30.22,
-      "exitPrice": 30.22,
-      "exitDate": "2026-07-20T15:31:18.414Z",
-      "stopLoss": 27.8024,
-      "target": 34.753,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_RLAY",
-      "type": "rs_leader",
-      "symbol": "RLAY",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 14.45,
-      "exitPrice": 14.45,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 13.294,
-      "target": 16.6175,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_VSAT",
-      "type": "rs_leader",
-      "symbol": "VSAT",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 73.46,
-      "exitPrice": 73.46,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 67.5832,
-      "target": 84.479,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_SNDK",
-      "type": "rs_leader",
-      "symbol": "SNDK",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 1494.86,
-      "exitPrice": 1494.86,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 1375.2712,
-      "target": 1719.089,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_APLD",
-      "type": "rs_leader",
-      "symbol": "APLD",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 47.18,
-      "exitPrice": 47.18,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 43.4056,
-      "target": 54.257,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_MU",
-      "type": "rs_leader",
-      "symbol": "MU",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 746.46,
-      "exitPrice": 1040.069,
-      "exitDate": "2026-06-02T15:40:19.809Z",
-      "stopLoss": 686.7432,
-      "target": 858.429,
-      "status": "hit_target"
-    },
-    {
-      "id": "rs_leader_2026-05-21_LITE",
-      "type": "rs_leader",
-      "symbol": "LITE",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 957.33,
-      "exitPrice": 957.33,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 880.7436,
-      "target": 1100.9295,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_IMVT",
-      "type": "rs_leader",
-      "symbol": "IMVT",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 33.85,
-      "exitPrice": 33.85,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 31.142,
-      "target": 38.9275,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_RLMD",
-      "type": "rs_leader",
-      "symbol": "RLMD",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 7.15,
-      "exitPrice": 7.15,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 6.578,
-      "target": 8.2225,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_URGN",
-      "type": "rs_leader",
-      "symbol": "URGN",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 29.94,
-      "exitPrice": 29.94,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 27.5448,
-      "target": 34.431,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_BE",
-      "type": "rs_leader",
-      "symbol": "BE",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 314,
-      "exitPrice": 314,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 288.88,
-      "target": 361.1,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_FCEL",
-      "type": "rs_leader",
-      "symbol": "FCEL",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 24.39,
-      "exitPrice": 24.39,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 22.4388,
-      "target": 28.0485,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_TTMI",
-      "type": "rs_leader",
-      "symbol": "TTMI",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 175.27,
-      "exitPrice": 175.27,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 161.2484,
-      "target": 201.5605,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_SEDG",
-      "type": "rs_leader",
-      "symbol": "SEDG",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 62.6,
-      "exitPrice": 62.6,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 57.592,
-      "target": 71.99,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_ASTS",
-      "type": "rs_leader",
-      "symbol": "ASTS",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 94.75,
-      "exitPrice": 94.75,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 87.17,
-      "target": 108.9625,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_SITM",
-      "type": "rs_leader",
-      "symbol": "SITM",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 701.76,
-      "exitPrice": 701.76,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 645.6192,
-      "target": 807.024,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_CIEN",
-      "type": "rs_leader",
-      "symbol": "CIEN",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 577.61,
-      "exitPrice": 577.61,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 531.4012,
-      "target": 664.2515,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_BLDP",
-      "type": "rs_leader",
-      "symbol": "BLDP",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 5.24,
-      "exitPrice": 5.24,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 4.8208,
-      "target": 6.026,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_RKLB",
-      "type": "rs_leader",
-      "symbol": "RKLB",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 128.48,
-      "exitPrice": 128.48,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 118.2016,
-      "target": 147.752,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_LRCX",
-      "type": "rs_leader",
-      "symbol": "LRCX",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 298.13,
-      "exitPrice": 363.78,
-      "exitDate": "2026-07-02T15:43:29.525Z",
-      "stopLoss": 274.2796,
-      "target": 342.8495,
-      "status": "hit_target"
-    },
-    {
-      "id": "rs_leader_2026-05-21_ONTO",
-      "type": "rs_leader",
-      "symbol": "ONTO",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 258.52,
-      "exitPrice": 258.52,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 237.8384,
-      "target": 297.298,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_PL",
-      "type": "rs_leader",
-      "symbol": "PL",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 42.57,
-      "exitPrice": 31.28,
-      "exitDate": "2026-07-02T18:28:19.035Z",
-      "stopLoss": 39.1644,
-      "target": 48.9555,
-      "status": "hit_stop"
-    },
-    {
-      "id": "rs_leader_2026-05-21_NBR",
-      "type": "rs_leader",
-      "symbol": "NBR",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 104.47,
-      "exitPrice": 104.47,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 96.1124,
-      "target": 120.1405,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_TSEM",
-      "type": "rs_leader",
-      "symbol": "TSEM",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 271.88,
-      "exitPrice": 271.88,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 250.1296,
-      "target": 312.662,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_LABU",
-      "type": "rs_leader",
-      "symbol": "LABU",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 175.1,
-      "exitPrice": 175.1,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 161.092,
-      "target": 201.365,
-      "status": "timed_out"
-    },
-    {
-      "id": "rs_leader_2026-05-21_CIFR",
-      "type": "rs_leader",
-      "symbol": "CIFR",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 20.63,
-      "exitPrice": 20.63,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 18.9796,
-      "target": 23.7245,
-      "status": "timed_out"
-    },
-    {
-      "id": "discovery_2026-05-21_ENPH",
-      "type": "discovery",
-      "symbol": "ENPH",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 60.62,
-      "exitPrice": 60.62,
-      "exitDate": "2026-07-20T18:42:15.745Z",
-      "stopLoss": 55.7704,
-      "target": 69.713,
-      "status": "timed_out"
-    },
-    {
-      "id": "discovery_2026-05-21_RDW",
-      "type": "discovery",
-      "symbol": "RDW",
-      "triggeredAt": "2026-05-21T16:31:33.519Z",
-      "entryPrice": 14.69,
-      "exitPrice": 20.68,
-      "exitDate": "2026-06-01T22:33:13.021Z",
-      "stopLoss": 13.5148,
-      "target": 16.8935,
-      "status": "hit_target"
-    },
-    {
       "id": "discovery_2026-05-21_SQNS",
       "type": "discovery",
       "symbol": "SQNS",
@@ -85482,11 +84930,11 @@
       "symbol": "NVTS",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 21.32,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.32,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.6144,
       "target": 24.518,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_EXAS",
@@ -85494,11 +84942,11 @@
       "symbol": "EXAS",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 104.91,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 104.91,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 96.5172,
       "target": 120.6465,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_ARWR",
@@ -85506,11 +84954,11 @@
       "symbol": "ARWR",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 76.67,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 76.67,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 70.5364,
       "target": 88.1705,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_LFST",
@@ -85518,11 +84966,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 13.16,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.16,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.1072,
       "target": 15.134,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_KRYS",
@@ -85566,11 +85014,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 47.44,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 47.44,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 43.6448,
       "target": 54.556,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_RCEL",
@@ -85578,11 +85026,11 @@
       "symbol": "RCEL",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 15.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 15.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.5912,
       "target": 18.239,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_CNC",
@@ -85602,11 +85050,11 @@
       "symbol": "FSLY",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 27.81,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 27.81,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 25.5852,
       "target": 31.9815,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_FCEL",
@@ -85626,11 +85074,11 @@
       "symbol": "FOLD",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 14.49,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 14.49,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 13.3308,
       "target": 16.6635,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_TSM",
@@ -85638,11 +85086,11 @@
       "symbol": "TSM",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 404.35,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 404.35,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 372.002,
       "target": 465.0025,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_DAWN",
@@ -85650,11 +85098,11 @@
       "symbol": "DAWN",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 21.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.8076,
       "target": 24.7595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_TBPH",
@@ -85662,11 +85110,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_NRIX",
@@ -85674,11 +85122,11 @@
       "symbol": "NRIX",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 26.5,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.5,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.38,
       "target": 30.475,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_ONTO",
@@ -85698,11 +85146,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 439.3,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 439.3,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 404.156,
       "target": 505.195,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_APA",
@@ -85710,11 +85158,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 50.69,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 50.69,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 46.6348,
       "target": 58.2935,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_AMRX",
@@ -85722,11 +85170,11 @@
       "symbol": "AMRX",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 21.3,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.3,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.596,
       "target": 24.495,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_VRA",
@@ -85734,11 +85182,11 @@
       "symbol": "VRA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 6.11,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.11,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 5.6212,
       "target": 7.0265,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_PBR",
@@ -85758,11 +85206,11 @@
       "symbol": "MRVI",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 8.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 7.5624,
       "target": 9.453,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_CNTA",
@@ -85770,11 +85218,11 @@
       "symbol": "CNTA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 39.59,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 39.59,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 36.4228,
       "target": 45.5285,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-27_SGRY",
@@ -85782,11 +85230,11 @@
       "symbol": "SGRY",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 23.25,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 23.25,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 21.39,
       "target": 26.7375,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-27_BRZE",
@@ -85794,11 +85242,11 @@
       "symbol": "BRZE",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 45.79,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 45.79,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 42.1268,
       "target": 52.6585,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-27_AEYE",
@@ -85806,11 +85254,11 @@
       "symbol": "AEYE",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 9.93,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 9.93,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 9.1356,
       "target": 11.4195,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-27_RRC",
@@ -85818,11 +85266,11 @@
       "symbol": "RRC",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 54.58,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 54.58,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 50.2136,
       "target": 62.767,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-27_PANW",
@@ -85842,11 +85290,11 @@
       "symbol": "HIMX",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 19.06,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 19.06,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 17.5352,
       "target": 21.919,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-27_CRL",
@@ -85866,11 +85314,11 @@
       "symbol": "OSPN",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 20.42,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 20.42,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 18.7864,
       "target": 23.483,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_APA",
@@ -85878,11 +85326,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 50.69,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 50.69,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 46.6348,
       "target": 58.2935,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_MPC",
@@ -85890,11 +85338,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 439.3,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 439.3,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 404.156,
       "target": 505.195,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_PACS",
@@ -85902,11 +85350,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 47.44,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 47.44,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 43.6448,
       "target": 54.556,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_FSLY",
@@ -85914,11 +85362,11 @@
       "symbol": "FSLY",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 27.81,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 27.81,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 25.5852,
       "target": 31.9815,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_ONTO",
@@ -85938,11 +85386,11 @@
       "symbol": "MRVI",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 8.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 7.5624,
       "target": 9.453,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_ARWR",
@@ -85950,11 +85398,11 @@
       "symbol": "ARWR",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 76.67,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 76.67,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 70.5364,
       "target": 88.1705,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_LFST",
@@ -85962,11 +85410,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 13.16,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.16,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.1072,
       "target": 15.134,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_KRYS",
@@ -85986,11 +85434,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 47.44,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 47.44,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 43.6448,
       "target": 54.556,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_PACS",
@@ -85998,11 +85446,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 47.44,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 47.44,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 43.6448,
       "target": 54.556,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_RCEL",
@@ -86010,11 +85458,11 @@
       "symbol": "RCEL",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 15.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 15.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.5912,
       "target": 18.239,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_CNC",
@@ -86034,11 +85482,11 @@
       "symbol": "DAWN",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 21.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.8076,
       "target": 24.7595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_TBPH",
@@ -86046,11 +85494,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_NRIX",
@@ -86058,11 +85506,11 @@
       "symbol": "NRIX",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 26.5,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.5,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.38,
       "target": 30.475,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_ONTO",
@@ -86094,11 +85542,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 439.3,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 439.3,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 404.156,
       "target": 505.195,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_MPC",
@@ -86106,11 +85554,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 439.3,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 439.3,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 404.156,
       "target": 505.195,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_APA",
@@ -86118,11 +85566,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 50.69,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 50.69,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 46.6348,
       "target": 58.2935,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_APA",
@@ -86130,11 +85578,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 50.69,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 50.69,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 46.6348,
       "target": 58.2935,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_AMRX",
@@ -86142,11 +85590,11 @@
       "symbol": "AMRX",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 21.3,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.3,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.596,
       "target": 24.495,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_VRA",
@@ -86154,11 +85602,11 @@
       "symbol": "VRA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 6.11,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.11,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 5.6212,
       "target": 7.0265,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_CNTA",
@@ -86166,11 +85614,11 @@
       "symbol": "CNTA",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 39.59,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 39.59,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 36.4228,
       "target": 45.5285,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_BRZE",
@@ -86178,11 +85626,11 @@
       "symbol": "BRZE",
       "triggeredAt": "2026-10-27T18:49:39.647Z",
       "entryPrice": 45.79,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 45.79,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 42.1268,
       "target": 52.6585,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_CRL",
@@ -86202,11 +85650,11 @@
       "symbol": "CAKE",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 108.47,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 108.47,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 99.7924,
       "target": 124.7405,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_TXN",
@@ -86214,11 +85662,11 @@
       "symbol": "TXN",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 308.91,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 308.91,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 284.1972,
       "target": 355.2465,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_TRGP",
@@ -86226,11 +85674,11 @@
       "symbol": "TRGP",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 302.61,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 302.61,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 278.4012,
       "target": 348.0015,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_OGN",
@@ -86238,11 +85686,11 @@
       "symbol": "OGN",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 13.75,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.75,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.65,
       "target": 15.8125,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_FOSL",
@@ -86250,11 +85698,11 @@
       "symbol": "FOSL",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 6.66,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.66,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 6.1272,
       "target": 7.659,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_AMD",
@@ -86274,11 +85722,11 @@
       "symbol": "PEB",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 21.31,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.31,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.6052,
       "target": 24.5065,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-27_MRVL",
@@ -86298,11 +85746,11 @@
       "symbol": "APPN",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 49.94,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.94,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.9448,
       "target": 57.431,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_TXN",
@@ -86310,11 +85758,11 @@
       "symbol": "TXN",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 308.91,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 308.91,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 284.1972,
       "target": 355.2465,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_FOSL",
@@ -86322,11 +85770,11 @@
       "symbol": "FOSL",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 6.66,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.66,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 6.1272,
       "target": 7.659,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_AMD",
@@ -86346,11 +85794,11 @@
       "symbol": "PEB",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 21.31,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.31,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.6052,
       "target": 24.5065,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-27_MRVL",
@@ -86370,11 +85818,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_CAKE",
@@ -86382,11 +85830,11 @@
       "symbol": "CAKE",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 108.47,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 108.47,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 99.7924,
       "target": 124.7405,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_CAKE",
@@ -86394,11 +85842,11 @@
       "symbol": "CAKE",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 108.47,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 108.47,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 99.7924,
       "target": 124.7405,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_TXN",
@@ -86406,11 +85854,11 @@
       "symbol": "TXN",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 308.91,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 308.91,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 284.1972,
       "target": 355.2465,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_TRGP",
@@ -86418,11 +85866,11 @@
       "symbol": "TRGP",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 302.61,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 302.61,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 278.4012,
       "target": 348.0015,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_TRGP",
@@ -86430,11 +85878,11 @@
       "symbol": "TRGP",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 302.61,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 302.61,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 278.4012,
       "target": 348.0015,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_FOSL",
@@ -86442,11 +85890,11 @@
       "symbol": "FOSL",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 6.66,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.66,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 6.1272,
       "target": 7.659,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_FOSL",
@@ -86454,11 +85902,11 @@
       "symbol": "FOSL",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 6.66,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.66,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 6.1272,
       "target": 7.659,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_AMD",
@@ -86490,11 +85938,11 @@
       "symbol": "PEB",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 21.31,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.31,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.6052,
       "target": 24.5065,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-27_PEB",
@@ -86502,11 +85950,11 @@
       "symbol": "PEB",
       "triggeredAt": "2026-10-27T21:04:53.136Z",
       "entryPrice": 21.31,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.31,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.6052,
       "target": 24.5065,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-27_MRVL",
@@ -86526,11 +85974,11 @@
       "symbol": "EXAS",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 104.91,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 104.91,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 96.5172,
       "target": 120.6465,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_PACS",
@@ -86538,11 +85986,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 49.19,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.19,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.2548,
       "target": 56.5685,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_KLIC",
@@ -86550,11 +85998,11 @@
       "symbol": "KLIC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 102.04,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 102.04,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 93.8768,
       "target": 117.346,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_RNG",
@@ -86586,11 +86034,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 13.51,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.51,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.4292,
       "target": 15.5365,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_KOD",
@@ -86598,11 +86046,11 @@
       "symbol": "KOD",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 37.02,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 37.02,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 34.0584,
       "target": 42.573,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_MRNA",
@@ -86610,11 +86058,11 @@
       "symbol": "MRNA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 214.19,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 214.19,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 197.0548,
       "target": 246.3185,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_HUT",
@@ -86634,11 +86082,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_NRIX",
@@ -86646,11 +86094,11 @@
       "symbol": "NRIX",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 26.87,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.87,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.7204,
       "target": 30.9005,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_PBR",
@@ -86682,11 +86130,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 51.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.7112,
       "target": 59.639,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_DAWN",
@@ -86694,11 +86142,11 @@
       "symbol": "DAWN",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 21.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.8076,
       "target": 24.7595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_MRVI",
@@ -86706,11 +86154,11 @@
       "symbol": "MRVI",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 8.36,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.36,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 7.6912,
       "target": 9.614,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_FOLD",
@@ -86718,11 +86166,11 @@
       "symbol": "FOLD",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 14.49,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 14.49,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 13.3308,
       "target": 16.6635,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_MPC",
@@ -86730,11 +86178,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 441.98,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 441.98,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 406.6216,
       "target": 508.277,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_AMRX",
@@ -86742,11 +86190,11 @@
       "symbol": "AMRX",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 21.17,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.17,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.4764,
       "target": 24.3455,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_RLAY",
@@ -86766,11 +86214,11 @@
       "symbol": "VSAT",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 76.04,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 76.04,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 69.9568,
       "target": 87.446,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_FSLY",
@@ -86778,11 +86226,11 @@
       "symbol": "FSLY",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 26.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.7112,
       "target": 30.889,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_CNTA",
@@ -86790,11 +86238,11 @@
       "symbol": "CNTA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 39.59,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 39.59,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 36.4228,
       "target": 45.5285,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_AMD",
@@ -86814,11 +86262,11 @@
       "symbol": "NBR",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 89.9,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 89.9,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 82.708,
       "target": 103.385,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_AEYE",
@@ -86826,11 +86274,11 @@
       "symbol": "AEYE",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 11.36,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 11.36,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 10.4512,
       "target": 13.064,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_SGRY",
@@ -86838,11 +86286,11 @@
       "symbol": "SGRY",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 23.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 23.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 21.3624,
       "target": 26.703,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_RRC",
@@ -86850,11 +86298,11 @@
       "symbol": "RRC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 55.81,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 55.81,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 51.3452,
       "target": 64.1815,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_KIDS",
@@ -86862,11 +86310,11 @@
       "symbol": "KIDS",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 31.01,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 31.01,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 28.5292,
       "target": 35.6615,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_OSPN",
@@ -86874,11 +86322,11 @@
       "symbol": "OSPN",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 19.98,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 19.98,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 18.3816,
       "target": 22.977,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_APA",
@@ -86886,11 +86334,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 51.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.7112,
       "target": 59.639,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_MPC",
@@ -86898,11 +86346,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 441.98,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 441.98,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 406.6216,
       "target": 508.277,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_PACS",
@@ -86910,11 +86358,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 49.19,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.19,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.2548,
       "target": 56.5685,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_MU",
@@ -86934,11 +86382,11 @@
       "symbol": "MRVI",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 8.36,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.36,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 7.6912,
       "target": 9.614,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_FSLY",
@@ -86946,11 +86394,11 @@
       "symbol": "FSLY",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 26.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.7112,
       "target": 30.889,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_AMD",
@@ -86970,11 +86418,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 49.19,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.19,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.2548,
       "target": 56.5685,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_PACS",
@@ -86982,11 +86430,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 49.19,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.19,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.2548,
       "target": 56.5685,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_KLIC",
@@ -86994,11 +86442,11 @@
       "symbol": "KLIC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 102.04,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 102.04,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 93.8768,
       "target": 117.346,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_CNC",
@@ -87018,11 +86466,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 13.51,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.51,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.4292,
       "target": 15.5365,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_TBPH",
@@ -87030,11 +86478,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_TBPH",
@@ -87042,11 +86490,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_NRIX",
@@ -87054,11 +86502,11 @@
       "symbol": "NRIX",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 26.87,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.87,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.7204,
       "target": 30.9005,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_MU",
@@ -87078,11 +86526,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 51.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.7112,
       "target": 59.639,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_APA",
@@ -87090,11 +86538,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 51.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.7112,
       "target": 59.639,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_DAWN",
@@ -87102,11 +86550,11 @@
       "symbol": "DAWN",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 21.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.8076,
       "target": 24.7595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_MPC",
@@ -87114,11 +86562,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 441.98,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 441.98,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 406.6216,
       "target": 508.277,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_MPC",
@@ -87126,11 +86574,11 @@
       "symbol": "MPC",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 441.98,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 441.98,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 406.6216,
       "target": 508.277,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_AMRX",
@@ -87138,11 +86586,11 @@
       "symbol": "AMRX",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 21.17,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.17,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.4764,
       "target": 24.3455,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_RLAY",
@@ -87174,11 +86622,11 @@
       "symbol": "CNTA",
       "triggeredAt": "2026-10-28T18:58:05.317Z",
       "entryPrice": 39.59,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 39.59,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 36.4228,
       "target": 45.5285,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_AMD",
@@ -87210,11 +86658,11 @@
       "symbol": "RCEL",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 16.5,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.5,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 15.18,
       "target": 18.975,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_TXN",
@@ -87222,11 +86670,11 @@
       "symbol": "TXN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 309.83,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 309.83,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 285.0436,
       "target": 356.3045,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_VRA",
@@ -87234,11 +86682,11 @@
       "symbol": "VRA",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 6.38,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.38,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 5.8696,
       "target": 7.337,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_FTNT",
@@ -87258,11 +86706,11 @@
       "symbol": "EAT",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 220.74,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 220.74,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 203.0808,
       "target": 253.851,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-28_OGN",
@@ -87270,11 +86718,11 @@
       "symbol": "OGN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 13.78,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.78,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.6776,
       "target": 15.847,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_GMAB",
@@ -87282,11 +86730,11 @@
       "symbol": "GMAB",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 57.29,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 57.29,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 52.7068,
       "target": 65.8835,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_ICLR",
@@ -87294,11 +86742,11 @@
       "symbol": "ICLR",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 214.16,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 214.16,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 197.0272,
       "target": 246.284,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_MANH",
@@ -87306,11 +86754,11 @@
       "symbol": "MANH",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 239.73,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 239.73,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 220.5516,
       "target": 275.6895,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-28_GDYN",
@@ -87318,11 +86766,11 @@
       "symbol": "GDYN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 8.75,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.75,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 8.05,
       "target": 10.0625,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-28_TXN",
@@ -87330,11 +86778,11 @@
       "symbol": "TXN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 309.83,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 309.83,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 285.0436,
       "target": 356.3045,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_LFST",
@@ -87342,11 +86790,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 13.39,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.39,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.3188,
       "target": 15.3985,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_RCEL",
@@ -87354,11 +86802,11 @@
       "symbol": "RCEL",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 16.5,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.5,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 15.18,
       "target": 18.975,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_TXN",
@@ -87366,11 +86814,11 @@
       "symbol": "TXN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 309.83,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 309.83,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 285.0436,
       "target": 356.3045,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_VRA",
@@ -87378,11 +86826,11 @@
       "symbol": "VRA",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 6.38,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.38,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 5.8696,
       "target": 7.337,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_MANH",
@@ -87390,11 +86838,11 @@
       "symbol": "MANH",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 239.73,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 239.73,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 220.5516,
       "target": 275.6895,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-28_GDYN",
@@ -87402,11 +86850,11 @@
       "symbol": "GDYN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 8.75,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.75,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 8.05,
       "target": 10.0625,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-28_GDYN",
@@ -87414,11 +86862,11 @@
       "symbol": "GDYN",
       "triggeredAt": "2026-10-28T21:25:56.966Z",
       "entryPrice": 8.75,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.75,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 8.05,
       "target": 10.0625,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_CAKE",
@@ -87426,11 +86874,11 @@
       "symbol": "CAKE",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 113.51,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 113.51,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 104.4292,
       "target": 130.5365,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_EXAS",
@@ -87438,11 +86886,11 @@
       "symbol": "EXAS",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 104.91,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 104.91,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 96.5172,
       "target": 120.6465,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_PACS",
@@ -87450,11 +86898,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 49.42,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.42,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.4664,
       "target": 56.833,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_LFST",
@@ -87462,11 +86910,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 13.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.4476,
       "target": 15.5595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_BKSY",
@@ -87474,11 +86922,11 @@
       "symbol": "BKSY",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 38.75,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 38.75,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 35.65,
       "target": 44.5625,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_RNG",
@@ -87510,11 +86958,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 51.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.1224,
       "target": 58.903,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_TBPH",
@@ -87522,11 +86970,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_AMRX",
@@ -87534,11 +86982,11 @@
       "symbol": "AMRX",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 21.14,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.14,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.4488,
       "target": 24.311,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_FCEL",
@@ -87558,11 +87006,11 @@
       "symbol": "DAWN",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 21.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.8076,
       "target": 24.7595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_RCEL",
@@ -87570,11 +87018,11 @@
       "symbol": "RCEL",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 16.7,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.7,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 15.364,
       "target": 19.205,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_NRIX",
@@ -87582,11 +87030,11 @@
       "symbol": "NRIX",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 26.77,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.77,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.6284,
       "target": 30.7855,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_FOLD",
@@ -87594,11 +87042,11 @@
       "symbol": "FOLD",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 14.49,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 14.49,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 13.3308,
       "target": 16.6635,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_ONTO",
@@ -87618,11 +87066,11 @@
       "symbol": "HP",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 39.5,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 39.5,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 36.34,
       "target": 45.425,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_TRGP",
@@ -87630,11 +87078,11 @@
       "symbol": "TRGP",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 309.85,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 309.85,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 285.062,
       "target": 356.3275,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_MRVI",
@@ -87642,11 +87090,11 @@
       "symbol": "MRVI",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 8.31,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.31,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 7.6452,
       "target": 9.5565,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_CGEM",
@@ -87654,11 +87102,11 @@
       "symbol": "CGEM",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 15.73,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 15.73,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.4716,
       "target": 18.0895,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_MRNA",
@@ -87666,11 +87114,11 @@
       "symbol": "MRNA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 217.99,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 217.99,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 200.5508,
       "target": 250.6885,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_SEDG",
@@ -87678,11 +87126,11 @@
       "symbol": "SEDG",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 61.76,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 61.76,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 56.8192,
       "target": 71.024,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_OGN",
@@ -87690,11 +87138,11 @@
       "symbol": "OGN",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 13.8,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.8,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.696,
       "target": 15.87,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_VRA",
@@ -87702,11 +87150,11 @@
       "symbol": "VRA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 6.65,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.65,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 6.118,
       "target": 7.6475,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_ANF",
@@ -87714,11 +87162,11 @@
       "symbol": "ANF",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 165.14,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 165.14,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 151.9288,
       "target": 189.911,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_AEYE",
@@ -87726,11 +87174,11 @@
       "symbol": "AEYE",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 14.06,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 14.06,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.9352,
       "target": 16.169,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_SGRY",
@@ -87738,11 +87186,11 @@
       "symbol": "SGRY",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 23.2,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 23.2,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 21.344,
       "target": 26.68,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_RRC",
@@ -87750,11 +87198,11 @@
       "symbol": "RRC",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 54.16,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 54.16,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 49.8272,
       "target": 62.284,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_GMAB",
@@ -87762,11 +87210,11 @@
       "symbol": "GMAB",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 55.85,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 55.85,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 51.382,
       "target": 64.2275,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_KIDS",
@@ -87774,11 +87222,11 @@
       "symbol": "KIDS",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 32.13,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 32.13,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 29.5596,
       "target": 36.9495,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_TDOC",
@@ -87786,11 +87234,11 @@
       "symbol": "TDOC",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 8.86,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.86,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 8.1512,
       "target": 10.189,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_ICLR",
@@ -87798,11 +87246,11 @@
       "symbol": "ICLR",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 214.97,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 214.97,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 197.7724,
       "target": 247.2155,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-29_APA",
@@ -87810,11 +87258,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 51.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.1224,
       "target": 58.903,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-29_PACS",
@@ -87822,11 +87270,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 49.42,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.42,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.4664,
       "target": 56.833,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-29_ONTO",
@@ -87846,11 +87294,11 @@
       "symbol": "MRVI",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 8.31,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 8.31,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 7.6452,
       "target": 9.5565,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-29_ANF",
@@ -87858,11 +87306,11 @@
       "symbol": "ANF",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 165.14,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 165.14,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 151.9288,
       "target": 189.911,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_CAKE",
@@ -87870,11 +87318,11 @@
       "symbol": "CAKE",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 113.51,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 113.51,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 104.4292,
       "target": 130.5365,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_PACS",
@@ -87882,11 +87330,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 49.42,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.42,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.4664,
       "target": 56.833,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-29_PACS",
@@ -87894,11 +87342,11 @@
       "symbol": "PACS",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 49.42,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 49.42,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 45.4664,
       "target": 56.833,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_LFST",
@@ -87906,11 +87354,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 13.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.4476,
       "target": 15.5595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-29_LFST",
@@ -87918,11 +87366,11 @@
       "symbol": "LFST",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 13.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 13.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 12.4476,
       "target": 15.5595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_RLAY",
@@ -87954,11 +87402,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 51.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.1224,
       "target": 58.903,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-29_APA",
@@ -87966,11 +87414,11 @@
       "symbol": "APA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 51.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 51.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 47.1224,
       "target": 58.903,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_TBPH",
@@ -87978,11 +87426,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-29_TBPH",
@@ -87990,11 +87438,11 @@
       "symbol": "TBPH",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 16.22,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 16.22,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.9224,
       "target": 18.653,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-29_AMRX",
@@ -88002,11 +87450,11 @@
       "symbol": "AMRX",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 21.14,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.14,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.4488,
       "target": 24.311,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_DAWN",
@@ -88014,11 +87462,11 @@
       "symbol": "DAWN",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 21.53,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 21.53,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 19.8076,
       "target": 24.7595,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_NRIX",
@@ -88026,11 +87474,11 @@
       "symbol": "NRIX",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 26.77,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 26.77,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 24.6284,
       "target": 30.7855,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_ONTO",
@@ -88062,11 +87510,11 @@
       "symbol": "HP",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 39.5,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 39.5,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 36.34,
       "target": 45.425,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_TRGP",
@@ -88074,11 +87522,11 @@
       "symbol": "TRGP",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 309.85,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 309.85,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 285.062,
       "target": 356.3275,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "earnings_play_2026-10-29_TRGP",
@@ -88086,11 +87534,11 @@
       "symbol": "TRGP",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 309.85,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 309.85,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 285.062,
       "target": 356.3275,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_CGEM",
@@ -88098,11 +87546,11 @@
       "symbol": "CGEM",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 15.73,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 15.73,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 14.4716,
       "target": 18.0895,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_VRA",
@@ -88110,11 +87558,11 @@
       "symbol": "VRA",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 6.65,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 6.65,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 6.118,
       "target": 7.6475,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_ANF",
@@ -88122,11 +87570,11 @@
       "symbol": "ANF",
       "triggeredAt": "2026-10-29T19:03:16.337Z",
       "entryPrice": 165.14,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 165.14,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 151.9288,
       "target": 189.911,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_CNC",
@@ -88146,11 +87594,11 @@
       "symbol": "EAT",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 219.9,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 219.9,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 202.308,
       "target": 252.885,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_OMER",
@@ -88158,11 +87606,11 @@
       "symbol": "OMER",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 18.95,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 18.95,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 17.434,
       "target": 21.7925,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_PTEN",
@@ -88170,11 +87618,11 @@
       "symbol": "PTEN",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 12.69,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 12.69,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 11.6748,
       "target": 14.5935,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_FSLY",
@@ -88182,11 +87630,11 @@
       "symbol": "FSLY",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 25.64,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 25.64,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 23.5888,
       "target": 29.486,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-29_NBR",
@@ -88194,11 +87642,11 @@
       "symbol": "NBR",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 88.58,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 88.58,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 81.4936,
       "target": 101.867,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_MANH",
@@ -88206,11 +87654,11 @@
       "symbol": "MANH",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 240.84,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 240.84,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 221.5728,
       "target": 276.966,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "discovery_2026-10-29_OSPN",
@@ -88218,11 +87666,11 @@
       "symbol": "OSPN",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 20.15,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 20.15,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 18.538,
       "target": 23.1725,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "triple_resonance_2026-10-29_FSLY",
@@ -88230,11 +87678,11 @@
       "symbol": "FSLY",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 25.64,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 25.64,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 23.5888,
       "target": 29.486,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_PTEN",
@@ -88242,11 +87690,11 @@
       "symbol": "PTEN",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 12.69,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 12.69,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 11.6748,
       "target": 14.5935,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_NBR",
@@ -88254,11 +87702,11 @@
       "symbol": "NBR",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 88.58,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 88.58,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 81.4936,
       "target": 101.867,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "vcp_breakout_2026-10-29_MANH",
@@ -88266,11 +87714,11 @@
       "symbol": "MANH",
       "triggeredAt": "2026-10-29T21:31:26.700Z",
       "entryPrice": 240.84,
-      "exitPrice": null,
-      "exitDate": null,
+      "exitPrice": 240.84,
+      "exitDate": "2026-12-28T23:30:09.556Z",
       "stopLoss": 221.5728,
       "target": 276.966,
-      "status": "open"
+      "status": "timed_out"
     },
     {
       "id": "rs_leader_2026-10-30_MGNX",
@@ -119998,6 +119446,558 @@
       "exitDate": null,
       "stopLoss": 185.9688,
       "target": 232.461,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_EXAS",
+      "type": "rs_leader",
+      "symbol": "EXAS",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 104.91,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 96.5172,
+      "target": 120.6465,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_INDV",
+      "type": "rs_leader",
+      "symbol": "INDV",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 36.76,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 33.8192,
+      "target": 42.274,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_VAL",
+      "type": "rs_leader",
+      "symbol": "VAL",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 105.43,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 96.9956,
+      "target": 121.2445,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_TBPH",
+      "type": "rs_leader",
+      "symbol": "TBPH",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 16.22,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 14.9224,
+      "target": 18.653,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_TNGX",
+      "type": "rs_leader",
+      "symbol": "TNGX",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 25.89,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 23.8188,
+      "target": 29.7735,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_MRVI",
+      "type": "rs_leader",
+      "symbol": "MRVI",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 8.04,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 7.3968,
+      "target": 9.246,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_FOLD",
+      "type": "rs_leader",
+      "symbol": "FOLD",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 14.49,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 13.3308,
+      "target": 16.6635,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_DAWN",
+      "type": "rs_leader",
+      "symbol": "DAWN",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 21.53,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 19.8076,
+      "target": 24.7595,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_MBX",
+      "type": "rs_leader",
+      "symbol": "MBX",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 68.44,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 62.9648,
+      "target": 78.706,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_OKTA",
+      "type": "rs_leader",
+      "symbol": "OKTA",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 230.97,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 212.4924,
+      "target": 265.6155,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_RLAY",
+      "type": "rs_leader",
+      "symbol": "RLAY",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 25.21,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 23.1932,
+      "target": 28.9915,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_RCEL",
+      "type": "rs_leader",
+      "symbol": "RCEL",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 19.61,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 18.0412,
+      "target": 22.5515,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_PANW",
+      "type": "rs_leader",
+      "symbol": "PANW",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 500.11,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 460.1012,
+      "target": 575.1265,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_KOD",
+      "type": "rs_leader",
+      "symbol": "KOD",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 112.68,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 103.6656,
+      "target": 129.582,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_MRNA",
+      "type": "rs_leader",
+      "symbol": "MRNA",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 234.82,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 216.0344,
+      "target": 270.043,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_FENC",
+      "type": "rs_leader",
+      "symbol": "FENC",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 18.16,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 16.7072,
+      "target": 20.884,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_CNTA",
+      "type": "rs_leader",
+      "symbol": "CNTA",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 39.59,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 36.4228,
+      "target": 45.5285,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_ETON",
+      "type": "rs_leader",
+      "symbol": "ETON",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 66.83,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 61.4836,
+      "target": 76.8545,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_HOLX",
+      "type": "rs_leader",
+      "symbol": "HOLX",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 76.01,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 69.9292,
+      "target": 87.4115,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_OSPN",
+      "type": "rs_leader",
+      "symbol": "OSPN",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 26.64,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 24.5088,
+      "target": 30.636,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_ESPR",
+      "type": "rs_leader",
+      "symbol": "ESPR",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 3.12,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 2.8704,
+      "target": 3.588,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_XERS",
+      "type": "rs_leader",
+      "symbol": "XERS",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 20.46,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 18.8232,
+      "target": 23.529,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_ATAI",
+      "type": "rs_leader",
+      "symbol": "ATAI",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 4.01,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 3.6892,
+      "target": 4.6115,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_VLO",
+      "type": "rs_leader",
+      "symbol": "VLO",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 366.07,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 336.7844,
+      "target": 420.9805,
+      "status": "open"
+    },
+    {
+      "id": "rs_leader_2026-12-28_PTEN",
+      "type": "rs_leader",
+      "symbol": "PTEN",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 11.18,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 10.2856,
+      "target": 12.857,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_INDV",
+      "type": "vcp_breakout",
+      "symbol": "INDV",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 36.76,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 33.8192,
+      "target": 42.274,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_VAL",
+      "type": "vcp_breakout",
+      "symbol": "VAL",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 105.43,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 96.9956,
+      "target": 121.2445,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_TBPH",
+      "type": "vcp_breakout",
+      "symbol": "TBPH",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 16.22,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 14.9224,
+      "target": 18.653,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_TNGX",
+      "type": "vcp_breakout",
+      "symbol": "TNGX",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 25.89,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 23.8188,
+      "target": 29.7735,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_MRVI",
+      "type": "vcp_breakout",
+      "symbol": "MRVI",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 8.04,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 7.3968,
+      "target": 9.246,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_DAWN",
+      "type": "vcp_breakout",
+      "symbol": "DAWN",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 21.53,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 19.8076,
+      "target": 24.7595,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_MBX",
+      "type": "vcp_breakout",
+      "symbol": "MBX",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 68.44,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 62.9648,
+      "target": 78.706,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_OKTA",
+      "type": "vcp_breakout",
+      "symbol": "OKTA",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 230.97,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 212.4924,
+      "target": 265.6155,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_RLAY",
+      "type": "vcp_breakout",
+      "symbol": "RLAY",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 25.21,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 23.1932,
+      "target": 28.9915,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_RCEL",
+      "type": "vcp_breakout",
+      "symbol": "RCEL",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 19.61,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 18.0412,
+      "target": 22.5515,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_PANW",
+      "type": "vcp_breakout",
+      "symbol": "PANW",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 500.11,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 460.1012,
+      "target": 575.1265,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_MRNA",
+      "type": "vcp_breakout",
+      "symbol": "MRNA",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 234.82,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 216.0344,
+      "target": 270.043,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_FENC",
+      "type": "vcp_breakout",
+      "symbol": "FENC",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 18.16,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 16.7072,
+      "target": 20.884,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_CNTA",
+      "type": "vcp_breakout",
+      "symbol": "CNTA",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 39.59,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 36.4228,
+      "target": 45.5285,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_ETON",
+      "type": "vcp_breakout",
+      "symbol": "ETON",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 66.83,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 61.4836,
+      "target": 76.8545,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_OSPN",
+      "type": "vcp_breakout",
+      "symbol": "OSPN",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 26.64,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 24.5088,
+      "target": 30.636,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_ESPR",
+      "type": "vcp_breakout",
+      "symbol": "ESPR",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 3.12,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 2.8704,
+      "target": 3.588,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_XERS",
+      "type": "vcp_breakout",
+      "symbol": "XERS",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 20.46,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 18.8232,
+      "target": 23.529,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_ATAI",
+      "type": "vcp_breakout",
+      "symbol": "ATAI",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 4.01,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 3.6892,
+      "target": 4.6115,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_VLO",
+      "type": "vcp_breakout",
+      "symbol": "VLO",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 366.07,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 336.7844,
+      "target": 420.9805,
+      "status": "open"
+    },
+    {
+      "id": "vcp_breakout_2026-12-28_PTEN",
+      "type": "vcp_breakout",
+      "symbol": "PTEN",
+      "triggeredAt": "2026-12-28T23:27:07.353Z",
+      "entryPrice": 11.18,
+      "exitPrice": null,
+      "exitDate": null,
+      "stopLoss": 10.2856,
+      "target": 12.857,
       "status": "open"
     }
   ]
