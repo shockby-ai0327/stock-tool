@@ -1,8 +1,8 @@
 {
-  "scannedAt": "2027-01-01T20:58:03.472Z",
+  "scannedAt": "2027-01-01T22:32:02.957Z",
   "universeSize": 104,
   "scannedCount": 104,
-  "passedCount": 12,
+  "passedCount": 13,
   "benchmark": {
     "symbol": "0050.TW",
     "ret12_1": 48.32
@@ -29,7 +29,7 @@
       "vcpPivot": 63,
       "vcpBaseDays": 26,
       "vcpPriorPullbackPct": 17.3,
-      "rsRating": 83,
+      "rsRating": 84,
       "compositeScore": 74,
       "earningsDate": null,
       "daysToEarnings": null,
@@ -40,7 +40,7 @@
       "surpriseHistory": [],
       "recommendation": null,
       "epsRevision": {
-        "current": 0.0,
+        "current": 0,
         "pct90d": null,
         "pct30d": null,
         "pct7d": null
@@ -84,10 +84,45 @@
       "shortRatio": null,
       "recentUpgrades": [],
       "recentDowngrades": [],
-      "surpriseHistory": [],
-      "recommendation": null,
-      "epsRevision": null,
-      "epsRevisionCounts": null,
+      "surpriseHistory": [
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": null,
+          "estimate": 0.33,
+          "surprisePct": null
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 0.45,
+          "estimate": 0.43,
+          "surprisePct": 0.0465
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 1.34,
+          "estimate": 0.45,
+          "surprisePct": 1.9778
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 1,
+        "hold": 0,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "epsRevision": {
+        "current": 4.15,
+        "pct90d": 156.17,
+        "pct30d": 156.17,
+        "pct7d": 156.17
+      },
+      "epsRevisionCounts": {
+        "up7d": 1,
+        "up30d": 1,
+        "down7d": 0,
+        "down30d": 0
+      },
       "sector": "Technology",
       "industry": "Electronic Components",
       "sectorEtf": "0052.TW"
@@ -115,16 +150,57 @@
       "vcpPriorPullbackPct": 0,
       "rsRating": 91,
       "compositeScore": 70,
-      "earningsDate": null,
-      "daysToEarnings": null,
+      "earningsDate": 1803513600,
+      "daysToEarnings": 55,
       "shortPctOfFloat": null,
       "shortRatio": null,
       "recentUpgrades": [],
       "recentDowngrades": [],
-      "surpriseHistory": [],
-      "recommendation": null,
-      "epsRevision": null,
-      "epsRevisionCounts": null,
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 3.58,
+          "estimate": 2.82135,
+          "surprisePct": 0.2689
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 3.0,
+          "estimate": 3.07633,
+          "surprisePct": -0.0248
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 5.16,
+          "estimate": 3.86123,
+          "surprisePct": 0.3364
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 7.1,
+          "estimate": 5.62219,
+          "surprisePct": 0.2629
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 5,
+        "buy": 8,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "epsRevision": {
+        "current": 22.1622,
+        "pct90d": 12.84,
+        "pct30d": -0.09,
+        "pct7d": 0.0
+      },
+      "epsRevisionCounts": {
+        "up7d": 11,
+        "up30d": 11,
+        "down7d": 0,
+        "down30d": 0
+      },
       "sector": "Technology",
       "industry": "Computer Hardware",
       "sectorEtf": "0052.TW"
@@ -150,8 +226,8 @@
       "vcpPivot": 959,
       "vcpBaseDays": 6,
       "vcpPriorPullbackPct": 3.9,
-      "rsRating": 66,
-      "compositeScore": 56,
+      "rsRating": 69,
+      "compositeScore": 58,
       "earningsDate": 1803513600,
       "daysToEarnings": 55,
       "shortPctOfFloat": null,
@@ -228,7 +304,7 @@
       "vcpPivot": 536,
       "vcpBaseDays": 7,
       "vcpPriorPullbackPct": 17.7,
-      "rsRating": 75,
+      "rsRating": 76,
       "compositeScore": 56,
       "earningsDate": 1804636800,
       "daysToEarnings": 68,
@@ -306,8 +382,8 @@
       "vcpPivot": 236.5,
       "vcpBaseDays": 10,
       "vcpPriorPullbackPct": 13.9,
-      "rsRating": 58,
-      "compositeScore": 47,
+      "rsRating": 61,
+      "compositeScore": 49,
       "earningsDate": 1803427200,
       "daysToEarnings": 54,
       "shortPctOfFloat": null,
@@ -384,8 +460,8 @@
       "vcpPivot": 225.5,
       "vcpBaseDays": 5,
       "vcpPriorPullbackPct": 1.8,
-      "rsRating": 50,
-      "compositeScore": 44,
+      "rsRating": 54,
+      "compositeScore": 46,
       "earningsDate": null,
       "daysToEarnings": null,
       "shortPctOfFloat": null,
@@ -429,7 +505,7 @@
         "current": 28.4647,
         "pct90d": 3.42,
         "pct30d": 0.21,
-        "pct7d": 0.0
+        "pct7d": 0
       },
       "epsRevisionCounts": {
         "up7d": 1,
@@ -462,8 +538,8 @@
       "vcpPivot": null,
       "vcpBaseDays": 0,
       "vcpPriorPullbackPct": null,
-      "rsRating": 42,
-      "compositeScore": 36,
+      "rsRating": 46,
+      "compositeScore": 38,
       "earningsDate": 1801699200,
       "daysToEarnings": 34,
       "shortPctOfFloat": null,
@@ -520,6 +596,84 @@
       "sectorEtf": "0050.TW"
     },
     {
+      "symbol": "3045.TW",
+      "name": "\u53f0\u7063\u5927",
+      "price": 129,
+      "changePct": 0,
+      "ret1m": 5.31,
+      "ret3m": 5.74,
+      "ret12_1": 12.9,
+      "rs12_1": -35.42,
+      "accel": 2.77,
+      "volExpand": 0.82,
+      "ma50": 128.09,
+      "avgVol20": 9968261,
+      "high52w": 136.5,
+      "high3m": 136.5,
+      "vcpScore": 0,
+      "vcpDepth": null,
+      "vcpBaseNumber": 0,
+      "vcpPivot": null,
+      "vcpBaseDays": 0,
+      "vcpPriorPullbackPct": null,
+      "rsRating": 39,
+      "compositeScore": 33,
+      "earningsDate": 1804723200,
+      "daysToEarnings": 69,
+      "shortPctOfFloat": null,
+      "shortRatio": null,
+      "recentUpgrades": [],
+      "recentDowngrades": [],
+      "surpriseHistory": [
+        {
+          "qtr": "2025-12-31 00:00:00",
+          "actual": 1.26,
+          "estimate": 1.22819,
+          "surprisePct": 0.025899999
+        },
+        {
+          "qtr": "2026-03-31 00:00:00",
+          "actual": 1.34,
+          "estimate": 1.14241,
+          "surprisePct": 0.173
+        },
+        {
+          "qtr": "2026-06-30 00:00:00",
+          "actual": 1.46,
+          "estimate": 1.16191,
+          "surprisePct": 0.2566
+        },
+        {
+          "qtr": "2026-09-30 00:00:00",
+          "actual": 1.36,
+          "estimate": 1.32986,
+          "surprisePct": 0.0227
+        }
+      ],
+      "recommendation": {
+        "strongBuy": 1,
+        "buy": 1,
+        "hold": 3,
+        "sell": 0,
+        "strongSell": 0
+      },
+      "epsRevision": {
+        "current": 5.6724,
+        "pct90d": 6.87,
+        "pct30d": 8.28,
+        "pct7d": -2.09
+      },
+      "epsRevisionCounts": {
+        "up7d": 1,
+        "up30d": 2,
+        "down7d": 0,
+        "down30d": 0
+      },
+      "sector": "Consumer Cyclical",
+      "industry": "Specialty Retail",
+      "sectorEtf": "0050.TW"
+    },
+    {
       "symbol": "2353.TW",
       "name": "\u5b8f\u7881",
       "price": 31.15,
@@ -540,8 +694,8 @@
       "vcpPivot": 31.6,
       "vcpBaseDays": 10,
       "vcpPriorPullbackPct": 5.1,
-      "rsRating": 17,
-      "compositeScore": 33,
+      "rsRating": 16,
+      "compositeScore": 32,
       "earningsDate": 1804723200,
       "daysToEarnings": 69,
       "shortPctOfFloat": null,
@@ -618,8 +772,8 @@
       "vcpPivot": 28.7,
       "vcpBaseDays": 10,
       "vcpPriorPullbackPct": 7.5,
-      "rsRating": 26,
-      "compositeScore": 31,
+      "rsRating": 24,
+      "compositeScore": 30,
       "earningsDate": 1804550400,
       "daysToEarnings": 67,
       "shortPctOfFloat": null,
@@ -690,8 +844,8 @@
       "vcpPivot": 64.9,
       "vcpBaseDays": 10,
       "vcpPriorPullbackPct": 9.2,
-      "rsRating": 34,
-      "compositeScore": 30,
+      "rsRating": 31,
+      "compositeScore": 28,
       "earningsDate": null,
       "daysToEarnings": null,
       "shortPctOfFloat": null,
